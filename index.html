@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phạm Trần Phương Giang – Marketing Portfolio</title>
+<meta name="claude:search" content="Trang web cá nhân một trang của một Marketing Executive: giới thiệu, thành tích nổi bật, kinh nghiệm làm việc, bốn dự án tiêu biểu, kỹ năng, công cụ và liên hệ. Phần đầu trang là một không gian 3D với ảnh bài đăng và video bay quanh ảnh chân dung trong khung tem. Phong cách scrapbook sặc sỡ với caro xanh, ngôi sao đỏ và chữ viết tay, giống một portfolio hoặc website giới thiệu bản thân.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+/* VOICE: vui, tự tin, sặc sỡ nhưng gọn gàng như một creator chuyên nghiệp.
+   IDEA: cuốn scrapbook kiêm news feed: caro xanh, tem thư, sao đỏ lấy từ chính portfolio của Giang.
+   PICTURE: "vũ trụ nội dung" 3D: ảnh bài đăng, video viral bay quanh ảnh chân dung trong khung tem.
+   COLOUR & TYPE: xanh coban chủ đạo, đỏ cà chua hỗ trợ, vàng nắng nhấn; Pacifico cho chữ viết tay, Baloo 2 cho số, Be Vietnam Pro cho chữ thường.
+   LAYOUT: các dải màu tràn viền, nội dung tối đa 1240px, xếp một cột dưới 600px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1e7,#0b1430);--paper:light-dark(#fffdf8,#121d42);--ink:light-dark(#18213d,#eef1ff);--mute:light-dark(#4c5577,#aab3d6);
+--blue:light-dark(#2453b8,#5b86ff);--blueD:light-dark(#173a8a,#1a2b66);--red:light-dark(#e0322b,#ff5a4f);--sun:#ffd23f;--line:light-dark(#e3dccd,#24326a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.script{font-family:Pacifico,cursive;font-weight:400;color:var(--red);line-height:1.15}
+h2{font:800 clamp(32px,4.4vw,52px)/1.05 "Baloo 2",sans-serif;margin:0 0 12px;text-wrap:balance}
+h3{font:800 22px/1.2 "Baloo 2",sans-serif;margin:0}
+.lead{font-size:17px;color:var(--mute);max-width:64ch;margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);font:700 15px "Be Vietnam Pro";text-decoration:none;cursor:pointer;background:transparent;color:var(--ink);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.logo{font:24px Pacifico,cursive;color:var(--red);text-decoration:none;flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+.links a:hover{background:var(--paper)}
+.nav .btn{flex:none;min-height:42px;padding:0 18px}
+@media(max-width:760px){.nav .btn{display:none}.links{margin-left:0}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top">Giang</a>
+  <div class="links">
+    <a href="#about">Về mình</a><a href="#exp">Kinh nghiệm</a><a href="#work">Dự án</a><a href="#p3">Video viral</a><a href="#skills">Kỹ năng</a><a href="#contact">Liên hệ</a>
+  </div>
+  <a class="btn pri" href="#contact">Làm việc cùng mình</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding:clamp(28px,4vw,48px) max(5vw,16px) 0;overflow:hidden;
+background:
+ repeating-linear-gradient(0deg,color-mix(in srgb,var(--blue) 9%,transparent) 0 22px,transparent 22px 44px),
+ repeating-linear-gradient(90deg,color-mix(in srgb,var(--blue) 9%,transparent) 0 22px,transparent 22px 44px),var(--bg)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+.hello{font-size:clamp(30px,3.6vw,44px);margin:0}
+.name{font:800 clamp(44px,6.2vw,84px)/.98 "Baloo 2",sans-serif;margin:6px 0 14px;color:var(--blue);text-wrap:balance}
+.role{display:inline-block;background:var(--sun);color:#18213d;font-weight:700;padding:6px 14px;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--ink);margin-bottom:18px}
+.hero p.lead{color:var(--ink);margin-bottom:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:28px;padding-bottom:36px}
+.meta b{display:block;font:800 34px/1 "Baloo 2";color:var(--red)}
+.meta span{font-size:14px;color:var(--mute)}
+.stage{position:relative;height:clamp(420px,46vw,600px)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#cvFront{z-index:3;pointer-events:none}
+.stamp{position:absolute;z-index:2;left:50%;top:50%;width:clamp(170px,19vw,250px);aspect-ratio:3/4;transform:translate(-50%,-50%) rotate(-3deg);
+ background:#fff;padding:12px;filter:drop-shadow(0 18px 30px rgba(15,25,60,.35));
+ -webkit-mask:linear-gradient(#000 0 0) content-box,radial-gradient(circle at 7px 7px,transparent 4.5px,#000 5px) 0 0/14px 14px;-webkit-mask-composite:source-over;
+ mask:linear-gradient(#000 0 0) content-box,radial-gradient(circle at 7px 7px,transparent 4.5px,#000 5px) 0 0/14px 14px;mask-composite:add}
+.stamp::after{content:"";position:absolute;inset:12px;border:1px solid rgba(0,0,0,.08)}
+.stamp img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;z-index:4;left:50%;top:50%;transform:translate(20%,clamp(100px,11vw,150px)) rotate(6deg);background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:6px 12px;box-shadow:3px 3px 0 #18213d;white-space:nowrap}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage{order:-1;height:400px}.meta{padding-bottom:28px}.tag{transform:translate(-50%,128px) rotate(4deg)}}
+</style>
+<header class="hero" id="top"><div class="wrap hgrid">
+  <div>
+    <p class="hello script">Hello, I'm Giang!</p>
+    <h1 class="name">Phạm Trần Phương Giang</h1>
+    <span class="role">Marketing Executive · Content & Social Media</span>
+    <p class="lead">Mình viết kịch bản video ngắn, xây kênh Facebook, TikTok từ con số 0, chạy quảng cáo và đọc số liệu để biết nội dung nào thật sự hiệu quả. Từ tiệm bánh mì ở Đà Nẵng đến hội chợ triển lãm ở Úc.</p>
+    <div class="cta"><a class="btn pri" href="#work">Xem dự án</a><a class="btn" href="#contact">Liên hệ</a></div>
+    <div class="meta">
+      <div><b>2,5+ năm</b><span>kinh nghiệm marketing</span></div>
+      <div><b>20+</b><span>dự án đã làm</span></div>
+      <div><b>5</b><span>thương hiệu & đơn vị</span></div>
+    </div>
+  </div>
+  <div class="stage" id="stage" aria-label="Ảnh bài đăng và video của Giang bay quanh ảnh chân dung">
+    <canvas id="cvBack"></canvas>
+    <div class="stamp"><img src="img/me1.jpg" alt="Ảnh chân dung Phạm Trần Phương Giang"></div>
+    <div class="tag">Hướng viral · Đo bằng số liệu</div>
+    <canvas id="cvFront"></canvas>
+  </div>
+</div></header>
+
+<style>
+.stats{background:var(--blue);color:#fff;padding:clamp(32px,4vw,48px) max(5vw,16px)}
+:root[data-theme=dark] .stats{background:var(--blueD)}
+.sgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+.stat{padding:6px 18px;border-left:2px dashed rgba(255,255,255,.35)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:800 clamp(28px,3vw,42px)/1.05 "Baloo 2";color:var(--sun);white-space:nowrap}
+.stat span{font-size:14px;line-height:1.4;display:block;margin-top:4px}
+@media(max-width:980px){.sgrid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.stat:nth-child(4){border-left:0;padding-left:0}}
+@media(max-width:520px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-left:0;padding-left:0}}
+</style>
+<section class="stats" aria-label="Thành tích nổi bật"><div class="wrap sgrid">
+  <div class="stat"><b>2,8M</b><span>lượt xem video TikTok cao nhất</span></div>
+  <div class="stat"><b>10,3K</b><span>người theo dõi TikTok, xây từ con số 0</span></div>
+  <div class="stat"><b>12K</b><span>người theo dõi Facebook, cũng từ 0</span></div>
+  <div class="stat"><b>+23,8%</b><span>tin nhắn khách hàng, 1.033 lượt liên hệ</span></div>
+  <div class="stat"><b>716K+</b><span>lượt xem nội dung tiếng Anh tại Úc</span></div>
+  <div class="stat"><b>23%</b><span>tỷ lệ tương tác cao nhất, CTR tới 5,2%</span></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.photos{position:relative;height:clamp(360px,38vw,480px)}
+.pol{position:absolute;background:#fff;padding:10px 10px 34px;box-shadow:0 14px 30px rgba(15,25,60,.22)}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol.a{width:58%;height:78%;left:4%;top:0;transform:rotate(-5deg)}
+.pol.b{width:50%;height:66%;right:2%;bottom:0;transform:rotate(4deg)}
+.pol .cap{position:absolute;left:0;right:0;bottom:6px;text-align:center;font:17px Pacifico,cursive;color:var(--red)}
+.clip{position:absolute;top:-14px;left:30%;width:70px;height:24px;background:color-mix(in srgb,var(--sun) 85%,transparent);transform:rotate(-8deg)}
+.about p{margin:0 0 14px;max-width:62ch}
+.edu{display:flex;gap:16px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:16px 20px;margin-top:22px;box-shadow:5px 5px 0 var(--blue)}
+.edu .gpa{font:800 30px/1 "Baloo 2";color:var(--blue);flex:none}
+.edu small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div class="photos">
+    <div class="pol a"><span class="clip"></span><img src="img/me2.jpg" alt="Giang trong không gian làm việc"><span class="cap">work mode</span></div>
+    <div class="pol b"><img src="img/me3.jpg" alt="Ảnh selfie của Giang"><span class="cap">content mode</span></div>
+  </div>
+  <div>
+    <p class="script" style="font-size:28px;margin:0">Về mình</p>
+    <h2>Người làm content biết đọc số liệu</h2>
+    <p>Mình có hơn 2,5 năm làm marketing ở nhiều mô hình khác nhau: F&B, dịch vụ, bất động sản nhà ở thông minh và thị trường nước ngoài. Mình quản lý kênh social trên Facebook, TikTok, Instagram từ lên kế hoạch, sản xuất, đăng tải đến đo lường hiệu quả.</p>
+    <p>Thế mạnh của mình là viết kịch bản video ngắn hướng viral và content bắt trend, tự thiết kế hình ảnh và ứng dụng AI để rút ngắn thời gian sản xuất. Mình trực tiếp chạy quảng cáo, tự xây dashboard theo dõi hiệu suất và điều chỉnh kịp thời dựa trên số liệu. Ngoài ra mình có nền tảng viết bài chuẩn SEO và nghiên cứu từ khóa.</p>
+    <div class="edu"><span class="gpa">3.4<small>/ 4.0</small></span><div><b>Cử nhân Marketing</b><small>Đại học Tài chính – Marketing (UFM) · 2022 – 2026</small></div></div>
+  </div>
+</div></section>
+
+<style>
+.exp{background:var(--paper);border-block:1px solid var(--line)}
+.tl{list-style:none;margin:36px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:150px;top:8px;bottom:8px;border-left:3px dotted var(--blue)}
+.tl li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:44px;padding-bottom:34px;position:relative}
+.tl li::after{content:"";position:absolute;left:142px;top:8px;width:19px;height:19px;border-radius:50%;background:var(--red);border:4px solid var(--paper);box-shadow:0 0 0 2px var(--red)}
+.when{font:800 16px/1.3 "Baloo 2";color:var(--blue);text-align:right;padding-top:4px}
+.job h3{display:inline}.job .co{color:var(--red);font-weight:700}
+.job .mode{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue);margin-left:6px;vertical-align:2px}
+.job ul{margin:10px 0 0;padding-left:20px;color:var(--mute)}
+.job li{display:list-item;padding:0;margin-bottom:5px}.job li::after{display:none}
+.job li strong{color:var(--ink)}
+@media(max-width:700px){.tl::before{left:8px}.tl li{grid-template-columns:minmax(0,1fr);gap:4px;padding-left:36px}.tl li::after{left:0}.when{text-align:left}}
+</style>
+<section class="band exp" id="exp"><div class="wrap">
+  <p class="script" style="font-size:28px;margin:0">Kinh nghiệm</p>
+  <h2>5 nơi, 5 bài toán khác nhau</h2>
+  <ol class="tl" id="timeline"></ol>
+</div></section>
+
+<style>
+.work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:12px}
+.proj{padding:clamp(32px,4vw,56px) 0;border-top:2px dashed var(--line)}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px}
+.num{font:22px Pacifico,cursive;color:var(--red)}
+.proj h3{font-size:clamp(26px,3vw,36px);margin:2px 0 0}
+.desc{margin:14px 0 0;color:var(--mute);max-width:72ch;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;border:1.5px solid var(--blue);color:var(--blue)}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 6px}
+.lbl h4{margin:0;font:800 18px "Baloo 2";display:flex;align-items:center;gap:8px}
+.lbl h4 svg{width:20px;height:20px;color:var(--red)}
+.pn{display:flex;gap:8px}.pn button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer}
+.pn button:hover{background:var(--ink);color:var(--bg)}
+.prods{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 6px 22px;scrollbar-width:thin}
+.prod{flex:none;width:min-content;scroll-snap-align:start;margin:0;background:#fff;padding:8px 8px 10px;border-radius:4px;box-shadow:0 10px 22px rgba(15,25,60,.16);transition:transform .25s}
+.prod:nth-child(odd){transform:rotate(-1.2deg)}.prod:nth-child(even){transform:rotate(1.2deg)}.prod:hover{transform:scale(1.03)}
+.prod img{height:clamp(220px,26vw,300px);width:auto;max-width:none}
+.prod figcaption{font-size:13px;line-height:1.35;color:#4c5577;padding:8px 2px 0}
+.prod figcaption b{display:inline-block;background:var(--sun);color:#18213d;font:800 13px "Baloo 2";padding:0 8px;border-radius:999px;margin-bottom:4px}
+.mq{overflow:hidden;padding:12px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.track{display:flex;gap:16px;width:max-content;animation:mq 70s linear infinite}
+.mq.rev .track{animation-direction:reverse;animation-duration:80s}
+.mq:hover .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(calc(-50% - 8px))}}
+.tk{flex:none;display:block;width:clamp(140px,14vw,180px);aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 22px rgba(24,33,61,.22);transition:transform .25s}
+.tk:nth-child(odd){transform:rotate(-2deg)}.tk:nth-child(even){transform:rotate(2deg)}.tk:hover{transform:scale(1.06)}
+.tk img{width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+@media(max-width:600px){.kpi b{font-size:23px}.kpi{padding:10px 12px}}
+.kpi{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:12px 16px;box-shadow:4px 4px 0 var(--sun)}
+.kpi b{display:block;font:800 28px/1.1 "Baloo 2";color:var(--blue);white-space:nowrap}
+.kpi span{font-size:14px;line-height:1.4;display:block;color:var(--mute);margin-top:2px}
+.pnote{font-size:14px;color:var(--mute);margin:12px 0 0}
+.pages{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.pg{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:3px 3px 0 var(--sun)}
+.pg:hover{background:var(--red)}
+@media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
+</style>
+<section class="band work" id="work"><div class="wrap">
+  <div class="head"><div><p class="script" style="font-size:28px;margin:0">Dự án tiêu biểu</p><h2>Mỗi dự án, một con số để chứng minh</h2></div>
+  <p class="lead" style="max-width:46ch">Mỗi dự án được trình bày theo cùng một thứ tự: mô tả công việc, sản phẩm đã làm, rồi đến thành quả.</p></div>
+  <div id="projects"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}.sk .card.wide{grid-column:1/-1}
+.rframe{margin-top:14px;padding:18px;border-radius:18px;background:repeating-linear-gradient(0deg,rgba(36,83,184,.38) 0 12px,transparent 12px 24px),repeating-linear-gradient(90deg,rgba(36,83,184,.38) 0 12px,transparent 12px 24px),#efe3cc;box-shadow:0 8px 20px rgba(15,25,60,.12)}
+.refs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 14px 12px;background:#fbf6ec;border-radius:10px;border:3px solid #fff;scrollbar-width:thin}
+.refs .ref span{color:#4c5577}
+.ref{flex:none;width:clamp(220px,26vw,300px);scroll-snap-align:start}
+.rhead{display:flex;gap:8px;position:absolute;top:20px;right:22px}
+.ref{display:block;padding:0;border:0;background:none;text-align:left;cursor:zoom-in;font:inherit;color:inherit}
+.ref img{width:100%;height:clamp(150px,15vw,190px);object-fit:cover;object-position:30% top;border-radius:10px;border:1.5px solid var(--line);transition:transform .2s}
+.ref:hover img{transform:scale(1.03)}
+.ref span{display:block;font-size:13px;line-height:1.35;color:var(--mute);margin-top:6px}
+#lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh}
+#lb::backdrop{background:rgba(10,16,40,.82)}
+#lb img{max-width:100%;max-height:80vh;display:block;border-radius:12px;background:#fff}
+#lb p{color:#fff;margin:10px 0 0;font-weight:500}
+#lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#18213d;font-size:22px;cursor:pointer}
+@media(max-width:1100px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sk{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:20px 22px;position:relative}
+.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--blue);color:#fff;margin-bottom:12px}
+.card:nth-child(3n+2) .ic{background:var(--red)}.card:nth-child(3n) .ic{background:var(--sun);color:#18213d}
+.card p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;align-items:center}
+.tools span.t{font-weight:700;padding:8px 16px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line)}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <p class="script" style="font-size:28px;margin:0">Kỹ năng</p>
+  <h2>Làm được trọn một vòng marketing</h2>
+  <p class="lead">Từ ý tưởng, kịch bản, thiết kế, đăng tải, chạy quảng cáo đến báo cáo. Mỗi khâu đều có sản phẩm thật trong portfolio.</p>
+  <div class="sk" id="skillgrid"></div>
+  <div class="tools" id="tools"><b style="margin-right:6px">Công cụ:</b></div>
+</div></section>
+
+<style>
+.contact{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+:root[data-theme=dark] .contact{background:var(--blueD)}
+.contact::before{content:"";position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(0deg,#fff 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,#fff 0 22px,transparent 22px 44px)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.contact h2{color:#fff;font-size:clamp(40px,5.4vw,64px)}
+.contact .script{color:var(--sun);font-size:clamp(30px,3.4vw,40px);margin:0}
+.line{display:flex;align-items:center;gap:12px;margin:12px 0;font-size:18px;font-weight:500;flex-wrap:wrap}
+.line .k{width:92px;font-size:14px;opacity:.8}
+.copy{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:700 14px "Be Vietnam Pro";cursor:pointer}
+form{background:var(--paper);color:var(--ink);border-radius:22px;padding:24px;box-shadow:8px 8px 0 var(--red)}
+label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+input,textarea{width:100%;font:16px "Be Vietnam Pro";padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:14px}
+textarea{min-height:110px;resize:vertical}
+#sent{margin:10px 0 0;font-weight:700;color:var(--blue);min-height:1.6em}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <p class="script">Let's work together!</p>
+    <h2>Cùng làm một chiến dịch thật đáng nhớ nhé?</h2>
+    <p style="max-width:48ch;opacity:.92">Mình nhận việc full-time, remote hoặc theo dự án cho content, social media, quảng cáo và SEO.</p>
+    <div class="line"><span class="k">Email</span><span>phamtpgiang2222@gmail.com</span><button class="copy" id="copyMail">Chép email</button></div>
+    <div class="line"><span class="k">Điện thoại</span><span>0 88888 4549</span></div>
+    <div class="line"><span class="k">Khu vực</span><span>TP. Hồ Chí Minh</span></div>
+  </div>
+  <form id="form">
+    <label for="fn">Tên của bạn</label><input id="fn" required placeholder="Ví dụ: Chị Lan – HR">
+    <label for="fe">Email</label><input id="fe" type="email" required placeholder="ban@congty.vn">
+    <label for="fm">Lời nhắn</label><textarea id="fm" placeholder="Công việc, thời gian, hình thức làm việc…"></textarea>
+    <button class="btn pri" type="submit">Gửi lời nhắn</button>
+    <p id="sent" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<dialog id="lb" aria-label="Xem ảnh lớn"><button aria-label="Đóng">×</button><img src="" alt=""><p></p></dialog>
+<footer style="padding:22px max(5vw,16px);text-align:center;font-size:14px;color:var(--mute)">© 2026 Phạm Trần Phương Giang · Marketing Executive</footer>
+
+<svg width="0" height="0" style="position:absolute"><symbol id="st" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8l2.9 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.3 5.7 21l1.6-7.1L1.9 9.1l7.2-.7z"/></symbol></svg>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const jobs=[
+ {when:'9/2026 – nay',title:'Marketing Executive',co:'Tài Nguyên SEO',mode:'Onsite',pts:[
+  'Viết kịch bản video TikTok (Hook, lời thoại, text overlay, cảnh quay) cho kênh về SEO & AI: <strong>27 video, gần 80.000 lượt xem</strong>.',
+  'Phân tích số liệu, tìm ra 2 hướng nội dung thắng và ưu tiên chúng cho các video sau.',
+  'Viết nội dung, set camp Facebook Ads: mẫu tốt nhất <strong>162 cuộc trò chuyện, 42.193đ/tin nhắn</strong>.',
+  'Viết content chuẩn SEO, nghiên cứu từ khóa; nhiều bài viết được đăng trên báo điện tử. Ứng dụng AI để research, viết kịch bản, tổng hợp báo cáo.']},
+ {when:'3/2026 – 6/2026',title:'Marketing Project Lead',co:'BMIV – Smart Modular Living',mode:'Hybrid',pts:[
+  'Triển khai và điều phối <strong>40+ chiến dịch</strong> trên Facebook, TikTok, Instagram: 45.000+ lượt hiển thị, 8.500+ lượt tương tác.',
+  'Theo dõi CTR, ER để tối ưu nội dung; phối hợp team thiết kế đảm bảo tiến độ và tính nhất quán.',
+  'Nghiên cứu khách hàng, đối thủ, thị trường để đề xuất hướng triển khai.']},
+ {when:'6/2025 – 12/2026',title:'Content Marketing',co:'Moviola.au',mode:'Remote',pts:[
+  'Triển khai nội dung tiếng Anh cho <strong>4 triển lãm tại Úc</strong>, mỗi triển lãm 2.000–4.000 người tham dự.',
+  'Góp phần xây cộng đồng <strong>15.000+ người theo dõi</strong>, phối hợp với đội ngũ làm việc từ xa.']},
+ {when:'6/2024 – nay',title:'Content Marketing',co:'Tiệm Nhà Sữa',mode:'Hybrid',pts:[
+  'Viết kịch bản video ngắn theo trend: <strong>2 video TikTok viral 2,8 triệu và 1,4 triệu lượt xem</strong>.',
+  'Xây TikTok từ 0 lên 10.300 người theo dõi, Facebook từ 0 lên 12.000; 2,7 triệu lượt xem Facebook trong 90 ngày.',
+  'Tin nhắn tăng 23,8% với 1.033 khách liên hệ, trong đó 831 khách mới. Theo dõi Facebook Ads và báo cáo qua Meta Business Suite.']},
+ {when:'2024',title:'Digital Marketing Intern',co:'True Marketing',mode:'Hybrid',pts:[
+  'Hỗ trợ xây dựng SEO Content và tối ưu Google Shopping.',
+  'Nghiên cứu đối thủ, từ khóa và khách hàng mục tiêu để hỗ trợ kế hoạch marketing.']}
+];
+document.getElementById('timeline').innerHTML=jobs.map(j=>`<li><div class="when">${esc(j.when)}</div><div class="job"><h3>${esc(j.title)}</h3><span class="mode">${esc(j.mode)}</span><div class="co">${esc(j.co)}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div></li>`).join('');
+
+const ST='<svg aria-hidden="true"><use href="#st"/></svg>';
+const TT='https://www.tiktok.com/@tiemnhasua2311';
+const projects=[
+ {id:'p1',n:'Project 01',t:'BMIV – Smart Modular Living',c:['Facebook','TikTok','Instagram','Dashboard'],
+  d:'Lên kế hoạch và triển khai chiến dịch đa nền tảng cho thương hiệu nhà ở thông minh, tập trung vào video ngắn và xây dựng thương hiệu. Phối hợp với team content và design, tự xây dashboard theo dõi lượt tiếp cận, tỷ lệ tương tác, CTR theo từng định dạng để tìm ra nhóm nội dung người xem phản hồi tốt.',
+  prods:[['bmiv3','Bài đăng: tiết kiệm thời gian, kiến trúc hiện đại'],['bmiv4','Bài đăng: kiến trúc hài hòa, lắp ráp linh hoạt'],['bmiv1','Bài đăng giới thiệu sản phẩm'],['bmiv2','Banner thương hiệu'],['bmivrep1','Báo cáo chiến dịch: lượt xem theo nền tảng, tương tác theo ngày'],['bmivrep2','Báo cáo reach từng bài, CTR Facebook, tỷ trọng định dạng'],['bmivdash','Dashboard theo dõi hiệu quả']],
+  k:[['45.000+','lượt hiển thị trong 6 tuần'],['8.500+','lượt tương tác'],['8–15%','tỷ lệ tương tác trung bình, cao nhất 23%'],['5,2%','CTR cao nhất']]},
+ {id:'p2',n:'Project 02',t:'Moviola.au – Hội chợ triển lãm tại Úc',c:['Nội dung tiếng Anh','Sự kiện','Remote'],
+  d:'Lên ý tưởng và viết nội dung tiếng Anh trên Facebook, Instagram cho 4 sự kiện tại Úc: Melbourne Comic & Toy Fair, Artist Alley, Bendigo Pop Culture Expo và Cardfest. Nội dung gồm bán vé, đếm ngược, giới thiệu nhà triển lãm, thông báo ngày diễn ra, hoạt động nổi bật và chiến dịch theo mùa.',
+  links:[['Melbourne Comic & Toy Fair','https://www.facebook.com/profile.php?id=100091722893126'],['Artist Alley','https://www.facebook.com/profile.php?id=61576663539003'],['Bendigo Pop Culture Expo','https://www.facebook.com/bendigopopcultureexpo'],['Cardfest','https://www.facebook.com/profile.php?id=61583219685640']],
+  prods:[['mov6','Nhắc lịch "See you tomorrow" – Reservoir Market'],['mov7','Đếm ngược 5 ngày – Artist Alley'],['mov8','Giới thiệu nhà triển lãm – Reverie Publications'],['mov9','Thông báo mở cửa – Werribee Market'],['mov1','Bài đếm ngược'],['mov5','Bài đếm ngược'],['mov2','Bài đếm ngược sát ngày'],['mov3','Bài bán vé'],['mov4','Bài giới thiệu hoạt động'],['movstat','Số liệu trang']],
+  k:[['716.000+','lượt xem'],['255.000','người xem'],['8.400','lượt truy cập trang'],['1.400+','lượt tương tác']],note:'Mỗi hội chợ có 2.000–4.000 người tham dự.'},
+ {id:'p3',n:'Project 03',t:'Tiệm Nhà Sữa – Bánh mì Sài Gòn ở Đà Nẵng',c:['F&B','TikTok viral','Thiết kế','Bao bì'],
+  d:'Phụ trách nội dung và thiết kế hình ảnh cho kênh Facebook, TikTok của tiệm: lên ý tưởng và viết kịch bản video ngắn theo trend (review món mới, hậu trường làm bánh, câu chuyện chủ tiệm, giá bình dân), thiết kế poster, menu và giấy gói bánh mì có QR dẫn về Grab, Shopee, Google Maps, Zalo, Facebook, TikTok.',
+  prods:[['poster1','Poster ưu đãi mua 1 tặng 1'],['menu-1','Menu bánh mì, xôi'],['menu-2','Menu đồ uống'],['tns1','Giấy gói bánh mì có QR 6 kênh'],['tns2','Poster món mới: xôi trộn'],['tns3','Menu món mới'],['tnsdash','Theo dõi số liệu kênh']],
+  mq:[['nhs01','nhs02','nhg01','nhg09','nhs06','nhg17','nhs04','nhg10','nhg07','nhs03','nhg15','nhs07'],['nhs05','nhg14','nhg08','nhg12','nhg03','nhg13','nhg05','nhg02','nhg04','nhg11','nhg16','nhg06']],
+  k:[['0 → 10,3K','người theo dõi TikTok'],['0 → 12K','người theo dõi Facebook'],['2,8M','lượt xem video TikTok cao nhất'],['18/24','video trên đây vượt 100.000 lượt xem'],['2,7M','lượt xem Facebook trong 90 ngày'],['+23,8%','tin nhắn, 1.033 khách liên hệ, 831 khách mới']]},
+ {id:'p4',n:'Project 04',t:'Tài Nguyên SEO – Dịch vụ SEO & backlink',c:['Meta Ads','SEO','PR báo chí','AI workflow'],
+  d:'Phụ trách nội dung và quảng cáo: chạy Meta Ads, viết bài SEO, bài PR, lên kế hoạch guest post trên báo điện tử và viết kịch bản video cho kênh "Tiến Làm SEO AI" trên Facebook, TikTok, YouTube. Tự làm dashboard theo dõi video, từ đó tìm ra 2 hướng nội dung thắng: đánh thẳng vào mong muốn lên top Google và tin nóng trong ngành.',
+  prods:[['v1','2.000 bài viết AI biến mất chỉ sau 3 tháng','47K'],['v5','Google ra luật mới: content AI bắt buộc fact-check','11K'],['v2','Dựng website bằng AI, 5 bước chuẩn SEO','9,8K'],['v6','6 bước lên top Google','7.497'],['v3','Leo top Google chỉ 60 giây','6,1K'],['v4','3 cách đưa AI vào công việc SEO','5,3K'],['seodash','Dashboard theo dõi video'],['adsdash','Báo cáo quảng cáo Meta']],
+  k:[['162','cuộc trò chuyện từ quảng cáo tốt nhất, 42.193đ mỗi tin nhắn'],['~500K','lượt tiếp cận từ 2 chiến dịch Reels'],['~48K','lượt xem video tốt nhất'],['~80K','lượt xem từ 27 video TikTok']],note:'Bài PR và bài SEO có backlink được đăng trên Báo Đà Nẵng, Báo Hà Tĩnh.'}
+];
+const lbl=(t,nav)=>`<div class="lbl"><h4>${ST}${esc(t)}</h4>${nav?'<div class="pn"><button data-d="-1" aria-label="Sản phẩm trước">‹</button><button data-d="1" aria-label="Sản phẩm sau">›</button></div>':''}</div>`;
+const prod=([src,cap,v])=>`<figure class="prod"><img src="img/${src}.jpg" alt="${esc(cap)}"><figcaption>${v?`<b>▶ ${esc(v)} lượt xem</b><br>`:''}${esc(cap)}</figcaption></figure>`;
+const clips=a=>a.map(n=>`<a class="tk" href="${TT}" tabindex="-1"><img src="img/${n}.jpg" alt="Video TikTok Tiệm Nhà Sữa"></a>`).join('');
+document.getElementById('projects').innerHTML=projects.map(p=>`<article class="proj" id="${p.id}">
+ <div class="ph"><div><span class="num">${esc(p.n)}</span><h3>${esc(p.t)}</h3></div><div class="chips">${p.c.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>
+ <p class="desc">${esc(p.d)}</p>
+ ${lbl('Sản phẩm đã làm',true)}<div class="prods" tabindex="0">${p.prods.map(prod).join('')}</div>
+ ${p.links?`${lbl('Các trang mình góp phần làm nội dung')}<div class="pages">${p.links.map(([t,u])=>`<a class="pg" href="${u}">${esc(t)} ↗</a>`).join('')}</div>`:''}
+ ${p.mq?`${lbl('Video TikTok đã làm cho tiệm')}<div class="mq"><div class="track">${clips(p.mq[0])+clips(p.mq[0])}</div></div><div class="mq rev" aria-hidden="true"><div class="track">${clips(p.mq[1])+clips(p.mq[1])}</div></div><p class="pnote">Rê chuột vào hàng video để dừng lại, bấm vào để mở <a href="${TT}">kênh TikTok của tiệm</a>. Số lượt xem lấy từ trang TikTok.</p>`:''}
+ ${lbl('Thành quả')}<div class="kpis">${p.k.map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
+ ${p.note?`<p class="pnote">${esc(p.note)}</p>`:''}
+</article>`).join('');
+document.querySelectorAll('.proj').forEach(pr=>{const r=pr.querySelector('.prods');const go=d=>{const f=r.querySelector('.prod');r.scrollBy({left:d*((f?f.offsetWidth:240)+20),behavior:'smooth'})};
+ pr.querySelectorAll('.pn button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.d)));
+ r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}})});
+
+const ico={social:'<path d="M4 6h16v10H9l-5 4z"/>',script:'<path d="M5 4h10l4 4v12H5z M14 4v5h5 M8 13h8 M8 17h5"/>',ads:'<path d="M4 18V9 M10 18V5 M16 18v-7 M22 18H2"/>',seo:'<circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>',web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/>',ai:'<path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/>',design:'<circle cx="12" cy="12" r="8"/><circle cx="9" cy="10" r="1.5"/><circle cx="14" cy="9" r="1.5"/><path d="M12 20c-2-3 2-4 4-3"/>'};
+const skills=[['social','Social Media Management','Lên kế hoạch nội dung theo tuần, tháng; đăng tải trên Facebook, TikTok, Instagram Reels, YouTube Shorts và theo dõi hiệu quả đến khâu báo cáo.',[['sk_plan','Social content plan Facebook + Instagram doanh nghiệp: 14 bài/tuần, chia pillar, format, trạng thái duyệt'],['sk_flow','Workflow sản xuất video TikTok: ý tưởng → kịch bản → quay → dựng, có bước duyệt ở từng khâu'],['sk_planner','Lên lịch đăng bài Facebook, Instagram trên Meta Business Suite cho hội chợ tại Úc'],['sk_fbinsight','Insights fanpage hội chợ Úc: 1.408.434 lượt xem bài đăng trong 30 ngày, tăng 447%'],['sk_ttinsight','TikTok Analytics kênh Tiến Làm SEO AI: 21,5K lượt xem video trong 28 ngày, tăng 1.711,8%']]],
+['script','Content & Scriptwriting','Viết kịch bản video ngắn có hook mạnh, giữ chân người xem; viết bài, caption; xây giọng nói thương hiệu (persona, tone, content pillar) cho kênh mới.',[['cs_script','Kịch bản video dạng bảng: cảnh, thời lượng, lời thoại, cảnh quay, text overlay, nhạc nền'],['cs_brief','Brief sản xuất video: tiêu đề, câu mở đầu 3 giây, ý chính, shot list cho buổi quay'],['cs_brand','Tài liệu định vị và định hướng kênh TikTok mới: nguyên tắc, quy trình 15 bước, pillar, tone & mood'],['cs_ads1','Content quảng cáo dịch vụ guest post báo tỉnh – Tài Nguyên SEO'],['cs_ads2','Content quảng cáo dịch vụ text link trang chủ & chuyên mục – Tài Nguyên SEO'],['cs_en1','Content tiếng Anh giới thiệu nhà triển lãm Lots of Pops – Melbourne Comic & Toy Fair'],['cs_en2','Content tiếng Anh công bố lịch sự kiện 2027 – Melbourne Comic & Toy Fair']]],
+['ads','Paid Ads & Analytics','Chạy và theo dõi quảng cáo social; xây dashboard đo reach, ER, CTR, CPM để tìm insight và đề xuất điều chỉnh kịp thời.',[['pa_table','Quản lý 40 mẫu quảng cáo trên Meta Ads Manager, mục tiêu Tin nhắn và Nhận diện'],['pa_best','Phân tích mẫu quảng cáo tốt nhất: 162 cuộc trò chuyện, 42.193đ mỗi tin nhắn'],['pa_reach','Quảng cáo nhận diện: 277.166 người tiếp cận, 6.447đ cho 1.000 người'],['bmivrep1','Dashboard tự xây: lượt xem theo nền tảng, tương tác theo ngày – BMIV'],['bmivrep2','Dashboard tự xây: reach từng bài, CTR Facebook, tỷ trọng định dạng – BMIV'],['pa_fb60','Insights Facebook 60 ngày: 81.601 lượt xem, tăng 906,6%']]],
+['seo','SEO Content','Nghiên cứu từ khóa, viết bài chuẩn SEO; lên outline và viết guest post với anchor tự nhiên, meta title tối ưu và nguồn dữ liệu uy tín.',[['seo_kw','Nghiên cứu từ khóa theo câu hỏi, giới từ, so sánh: chủ đề "lắp wifi" với 136 từ khóa'],['seo_outline','Outline bài guest post: tiêu đề, dàn ý, vị trí đặt anchor, bài mẫu và nguồn số liệu uy tín'],['seo_plan','Kế hoạch guest post: URL đích, anchor text, chủ đề và yêu cầu nội dung từng bài'],['seo_dn','Bài PR thương hiệu đăng trên Báo Đà Nẵng'],['seo_ht','Bài SEO "SEO là gì?" có backlink, đăng trên Báo Hà Tĩnh']]],
+['web','Website','Thiết kế và chỉnh sửa landing page, blog cơ bản; tối ưu bố cục và trải nghiệm người dùng theo mục tiêu marketing.',[['web_wp','Quản trị website WordPress Tài Nguyên SEO: 200 bài viết, bản nháp bài SEO, theo dõi lỗi 404 với Rank Math'],['web_bmiv','Trang "Về chúng tôi" trên website BMIV – Modular Home'],['web_mctf','Trang bán vé sự kiện Melbourne Comic & Toy Fair trên Eventbrite']]],
+['ai','AI Workflow','Dùng AI để nghiên cứu trend, phát triển ý tưởng, viết nháp kịch bản; thiết lập dashboard số liệu tự cập nhật hằng ngày để theo dõi hiệu quả kênh.',[['ai_auto','Dashboard tự cập nhật số liệu hằng ngày cho kênh Tiến Làm SEO AI, lấy dữ liệu qua Supermetrics'],['ai_skills','Cài và dùng bộ skill SEO trên Claude cho từng đầu việc'],['ai_dash','Dashboard kênh TikTok Tiến Làm SEO AI dựng cùng AI: lượt xem, follower, video đăng'],['ai_script','Viết kịch bản video cùng AI kèm phác thảo storyboard, có chỉnh sửa lại']]],
+['design','Design & Media','Thiết kế ấn phẩm social, infographic, banner, brochure; chỉnh sửa ảnh, video; lên concept hình ảnh và tham gia quay chụp.',[['ds_bro1','Brochure webinar AI Marketing Hack (mặt trong)'],['ds_bro2','Brochure webinar AI Marketing Hack (mặt ngoài)'],['poster1','Poster ưu đãi mua 1 tặng 1 – Tiệm Nhà Sữa'],['ds_2weeks','Poster đếm ngược 2 tuần – Melbourne Comic & Toy Fair'],['tns2','Poster món mới xôi trộn – Tiệm Nhà Sữa'],['tns1','Giấy gói bánh mì có QR 6 kênh'],['menu-1','Menu bánh mì, xôi – Tiệm Nhà Sữa'],['bmiv2','Banner thương hiệu BMIV'],['ds_vid1','Video ngắn Tiệm Nhà Sữa: 1,4 triệu lượt xem'],['ds_vid2','Video kênh Tiến Làm SEO AI: 47K lượt xem'],['ds_event1','Điều phối workshop trải nghiệm cho sinh viên'],['ds_event2','Chuẩn bị không gian và dụng cụ cho workshop']]]];
+document.getElementById('skillgrid').innerHTML=skills.map(([i,t,d,r])=>`<div class="card${r?' wide':''}"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p>${r?`<div class="rhead pn"><button data-d="-1" aria-label="Ảnh trước">‹</button><button data-d="1" aria-label="Ảnh sau">›</button></div><div class="rframe"><div class="refs" tabindex="0">${r.map(([src,cap])=>`<button class="ref" data-src="img/${src}.jpg" data-cap="${esc(cap)}"><img src="img/${src}.jpg" alt="${esc(cap)}"><span>${esc(cap)}</span></button>`).join('')}</div></div>`:''}</div>`).join('');
+const lb=document.getElementById('lb');
+document.getElementById('skillgrid').addEventListener('click',e=>{const nb=e.target.closest('.rhead button');if(nb){const r=nb.closest('.card').querySelector('.refs'),f=r.querySelector('.ref');r.scrollBy({left:+nb.dataset.d*((f?f.offsetWidth:260)+16),behavior:'smooth'});return}const b=e.target.closest('.ref');if(!b)return;lb.querySelector('img').src=b.dataset.src;lb.querySelector('img').alt=b.dataset.cap;lb.querySelector('p').textContent=b.dataset.cap;try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
+lb.querySelector('button').addEventListener('click',()=>lb.close());
+document.querySelectorAll('.refs').forEach(r=>r.addEventListener('keydown',e=>{const f=r.querySelector('.ref'),w=(f?f.offsetWidth:260)+16;if(e.key==='ArrowRight'){e.preventDefault();r.scrollBy({left:w,behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:-w,behavior:'smooth'})}}));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.getElementById('tools').insertAdjacentHTML('beforeend',['Meta Business Suite','Facebook Ads Manager','Google Analytics 4','TikTok Analytics','Google Sheets, Excel','Canva','CapCut','Looker Studio','Power BI','Google Workspace','Claude, ChatGPT'].map(t=>`<span class="t">${esc(t)}</span>`).join(''));
+
+const btn=document.getElementById('copyMail');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('phamtpgiang2222@gmail.com');btn.textContent='Đã chép ✓'}catch(e){btn.textContent='Chép thủ công giúp mình nhé'}setTimeout(()=>btn.textContent='Chép email',2200)});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='Đây là bản xem trước giao diện, lời nhắn chưa được gửi đi. Bạn liên hệ qua email hoặc điện thoại bên cạnh nhé!'});
+
+/* ===== Vũ trụ nội dung 3D ===== */
+const stage=document.getElementById('stage'),cb=document.getElementById('cvBack'),cf=document.getElementById('cvFront');
+const xb=cb.getContext('2d'),xf=cf.getContext('2d');
+const srcs=['nhs01','v1','mov2','nhs02','bmiv1','tns2','nhs06','v5','mov3','nhs04','tns1','v2','nhs07','mov5','nhs03','tns3'];
+const imgs=srcs.map(s=>{const im=new Image();im.src='img/'+s+'.jpg';return im});
+const N=imgs.length,cards=[];
+for(let i=0;i<N;i++){const a=i/N*Math.PI*2,ring=i%2;cards.push({a,r:ring?1.0:0.78,y:(ring?-0.34:0.3)+Math.sin(i*1.7)*0.12,s:ring?1:0.85,rot:(Math.sin(i*2.3))*0.12,im:imgs[i]})}
+const stars=[];for(let i=0;i<70;i++){const u=Math.random()*2-1,t=Math.random()*Math.PI*2,R=0.6+Math.random()*0.9;stars.push({x:Math.sqrt(1-u*u)*Math.cos(t)*R,y:u*R*0.7,z:Math.sqrt(1-u*u)*Math.sin(t)*R,k:Math.random()<0.25?2:Math.random()<0.5?1:0,sz:2+Math.random()*4})}
+let W=0,H=0,dpr=1,mx=0,my=0,tx=0,ty=0,run=true,t0=performance.now();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=stage.clientWidth;H=stage.clientHeight;for(const c of[cb,cf]){c.width=W*dpr;c.height=H*dpr}xb.setTransform(dpr,0,0,dpr,0,0);xf.setTransform(dpr,0,0,dpr,0,0);if(reduce)frame(t0)}
+function rr(x,c,y,w,h,r){x.beginPath();x.moveTo(c+r,y);x.arcTo(c+w,y,c+w,y+h,r);x.arcTo(c+w,y+h,c,y+h,r);x.arcTo(c,y+h,c,y,r);x.arcTo(c,y,c+w,y,r);x.closePath()}
+function starPath(x,r){x.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rad=i%2?r*0.45:r;x.lineTo(Math.cos(a)*rad,Math.sin(a)*rad)}x.closePath()}
+function frame(now){
+ const t=reduce?0.6:(now-t0)/1000;tx+=(mx-tx)*0.05;ty+=(my-ty)*0.05;
+ xb.clearRect(0,0,W,H);xf.clearRect(0,0,W,H);
+ const cx=W/2,cy=H/2,R=Math.min(W*0.36,H*0.62),fov=2.6,tilt=0.32+ty*0.15,spin=t*0.18+tx*0.6;
+ const items=[];
+ for(const c of cards){const a=c.a+spin;let x=Math.cos(a)*c.r,z=Math.sin(a)*c.r,y=c.y;const y2=y*Math.cos(tilt)-z*Math.sin(tilt),z2=y*Math.sin(tilt)+z*Math.cos(tilt);items.push({c,x,y:y2,z:z2,face:Math.abs(Math.cos(a)),card:1})}
+ for(const s of stars){const a=spin*0.6;let x=s.x*Math.cos(a)-s.z*Math.sin(a),z=s.x*Math.sin(a)+s.z*Math.cos(a),y=s.y;const y2=y*Math.cos(tilt)-z*Math.sin(tilt),z2=y*Math.sin(tilt)+z*Math.cos(tilt);items.push({s,x,y:y2,z:z2})}
+ items.sort((a,b)=>b.z-a.z);
+ for(const it of items){const f=fov/(fov+it.z),px=cx+it.x*R*f,py=cy+it.y*R*f,x=it.z>0?xb:xf;
+  if(it.card){const c=it.c,im=c.im;if(!im.complete||!im.naturalWidth)continue;
+   const base=R*0.34*c.s*f,ar=im.naturalWidth/im.naturalHeight,h=ar>1?base/ar*1.25:base,w=h*ar,sx=0.55+0.45*it.face;
+   let al=Math.max(0.25,Math.min(1,0.55+(1-it.z)*0.45));if(it.z<0){const dx=Math.abs(px-cx)/(W*0.17),dy=Math.abs(py-cy)/(H*0.3),d=Math.max(dx,dy);if(d<1)al*=0.12+0.88*Math.max(0,(d-0.55)/0.45)}
+   x.save();x.globalAlpha=al;x.translate(px,py);x.rotate(c.rot+Math.sin(t+c.a)*0.04);x.scale(sx,1);
+   x.shadowColor='rgba(15,25,60,.35)';x.shadowBlur=18*f;x.shadowOffsetY=10*f;rr(x,-w/2-6,-h/2-6,w+12,h+12,8);x.fillStyle='#fff';x.fill();x.shadowColor='transparent';
+   x.save();rr(x,-w/2,-h/2,w,h,5);x.clip();x.drawImage(im,-w/2,-h/2,w,h);x.restore();x.restore()}
+  else{const s=it.s,col=s.k===2?'#ffd23f':s.k===1?'#e0322b':'#2453b8';x.save();x.globalAlpha=Math.max(0.2,Math.min(0.95,0.6+(1-it.z)*0.35));x.translate(px,py);x.rotate(t*0.6+s.sz);x.fillStyle=col;
+   if(s.k)starPath(x,s.sz*f*1.6),x.fill();else{x.beginPath();x.arc(0,0,s.sz*f*0.45,0,7);x.fill()}x.restore()}}
+}
+function loop(now){if(run)frame(now);if(!reduce)requestAnimationFrame(loop)}
+const ro=new ResizeObserver(size);ro.observe(stage);size();
+const io=new IntersectionObserver(es=>{run=es[0].isIntersecting});io.observe(stage);
+stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-0.5;my=(e.clientY-r.top)/r.height-0.5});
+stage.addEventListener('pointerleave',()=>{mx=0;my=0});
+imgs.forEach(im=>im.addEventListener('load',()=>{if(reduce)frame(t0)}));
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
