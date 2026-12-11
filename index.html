@@ -96,7 +96,7 @@ background:
   </div>
   <div class="stage" id="stage" aria-label="Ảnh bài đăng và video của Giang bay quanh ảnh chân dung">
     <canvas id="cvBack"></canvas>
-    <div class="stamp"><img src="img/me1.jpg" alt="Ảnh chân dung Phạm Trần Phương Giang"></div>
+    <div class="stamp"><img src="me1.jpg" alt="Ảnh chân dung Phạm Trần Phương Giang"></div>
     <div class="tag">Hướng viral · Đo bằng số liệu</div>
     <canvas id="cvFront"></canvas>
   </div>
@@ -139,8 +139,8 @@ background:
 </style>
 <section class="band about" id="about"><div class="wrap">
   <div class="photos">
-    <div class="pol a"><span class="clip"></span><img src="img/me2.jpg" alt="Giang trong không gian làm việc"><span class="cap">work mode</span></div>
-    <div class="pol b"><img src="img/me3.jpg" alt="Ảnh selfie của Giang"><span class="cap">content mode</span></div>
+    <div class="pol a"><span class="clip"></span><img src="me2.jpg" alt="Giang trong không gian làm việc"><span class="cap">work mode</span></div>
+    <div class="pol b"><img src="me3.jpg" alt="Ảnh selfie của Giang"><span class="cap">content mode</span></div>
   </div>
   <div>
     <p class="script" style="font-size:28px;margin:0">Về mình</p>
@@ -339,8 +339,8 @@ const projects=[
   k:[['162','cuộc trò chuyện từ quảng cáo tốt nhất, 42.193đ mỗi tin nhắn'],['~500K','lượt tiếp cận từ 2 chiến dịch Reels'],['~48K','lượt xem video tốt nhất'],['~80K','lượt xem từ 27 video TikTok']],note:'Bài PR và bài SEO có backlink được đăng trên Báo Đà Nẵng, Báo Hà Tĩnh.'}
 ];
 const lbl=(t,nav)=>`<div class="lbl"><h4>${ST}${esc(t)}</h4>${nav?'<div class="pn"><button data-d="-1" aria-label="Sản phẩm trước">‹</button><button data-d="1" aria-label="Sản phẩm sau">›</button></div>':''}</div>`;
-const prod=([src,cap,v])=>`<figure class="prod"><img src="img/${src}.jpg" alt="${esc(cap)}"><figcaption>${v?`<b>▶ ${esc(v)} lượt xem</b><br>`:''}${esc(cap)}</figcaption></figure>`;
-const clips=a=>a.map(n=>`<a class="tk" href="${TT}" tabindex="-1"><img src="img/${n}.jpg" alt="Video TikTok Tiệm Nhà Sữa"></a>`).join('');
+const prod=([src,cap,v])=>`<figure class="prod"><img src="${src}.jpg" alt="${esc(cap)}"><figcaption>${v?`<b>▶ ${esc(v)} lượt xem</b><br>`:''}${esc(cap)}</figcaption></figure>`;
+const clips=a=>a.map(n=>`<a class="tk" href="${TT}" tabindex="-1"><img src="${n}.jpg" alt="Video TikTok Tiệm Nhà Sữa"></a>`).join('');
 document.getElementById('projects').innerHTML=projects.map(p=>`<article class="proj" id="${p.id}">
  <div class="ph"><div><span class="num">${esc(p.n)}</span><h3>${esc(p.t)}</h3></div><div class="chips">${p.c.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>
  <p class="desc">${esc(p.d)}</p>
@@ -362,7 +362,7 @@ const skills=[['social','Social Media Management','Lên kế hoạch nội dung 
 ['web','Website','Thiết kế và chỉnh sửa landing page, blog cơ bản; tối ưu bố cục và trải nghiệm người dùng theo mục tiêu marketing.',[['web_wp','Quản trị website WordPress Tài Nguyên SEO: 200 bài viết, bản nháp bài SEO, theo dõi lỗi 404 với Rank Math'],['web_bmiv','Trang "Về chúng tôi" trên website BMIV – Modular Home'],['web_mctf','Trang bán vé sự kiện Melbourne Comic & Toy Fair trên Eventbrite']]],
 ['ai','AI Workflow','Dùng AI để nghiên cứu trend, phát triển ý tưởng, viết nháp kịch bản; thiết lập dashboard số liệu tự cập nhật hằng ngày để theo dõi hiệu quả kênh.',[['ai_auto','Dashboard tự cập nhật số liệu hằng ngày cho kênh Tiến Làm SEO AI, lấy dữ liệu qua Supermetrics'],['ai_skills','Cài và dùng bộ skill SEO trên Claude cho từng đầu việc'],['ai_dash','Dashboard kênh TikTok Tiến Làm SEO AI dựng cùng AI: lượt xem, follower, video đăng'],['ai_script','Viết kịch bản video cùng AI kèm phác thảo storyboard, có chỉnh sửa lại']]],
 ['design','Design & Media','Thiết kế ấn phẩm social, infographic, banner, brochure; chỉnh sửa ảnh, video; lên concept hình ảnh và tham gia quay chụp.',[['ds_bro1','Brochure webinar AI Marketing Hack (mặt trong)'],['ds_bro2','Brochure webinar AI Marketing Hack (mặt ngoài)'],['poster1','Poster ưu đãi mua 1 tặng 1 – Tiệm Nhà Sữa'],['ds_2weeks','Poster đếm ngược 2 tuần – Melbourne Comic & Toy Fair'],['tns2','Poster món mới xôi trộn – Tiệm Nhà Sữa'],['tns1','Giấy gói bánh mì có QR 6 kênh'],['menu-1','Menu bánh mì, xôi – Tiệm Nhà Sữa'],['bmiv2','Banner thương hiệu BMIV'],['ds_vid1','Video ngắn Tiệm Nhà Sữa: 1,4 triệu lượt xem'],['ds_vid2','Video kênh Tiến Làm SEO AI: 47K lượt xem'],['ds_event1','Điều phối workshop trải nghiệm cho sinh viên'],['ds_event2','Chuẩn bị không gian và dụng cụ cho workshop']]]];
-document.getElementById('skillgrid').innerHTML=skills.map(([i,t,d,r])=>`<div class="card${r?' wide':''}"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p>${r?`<div class="rhead pn"><button data-d="-1" aria-label="Ảnh trước">‹</button><button data-d="1" aria-label="Ảnh sau">›</button></div><div class="rframe"><div class="refs" tabindex="0">${r.map(([src,cap])=>`<button class="ref" data-src="img/${src}.jpg" data-cap="${esc(cap)}"><img src="img/${src}.jpg" alt="${esc(cap)}"><span>${esc(cap)}</span></button>`).join('')}</div></div>`:''}</div>`).join('');
+document.getElementById('skillgrid').innerHTML=skills.map(([i,t,d,r])=>`<div class="card${r?' wide':''}"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p>${r?`<div class="rhead pn"><button data-d="-1" aria-label="Ảnh trước">‹</button><button data-d="1" aria-label="Ảnh sau">›</button></div><div class="rframe"><div class="refs" tabindex="0">${r.map(([src,cap])=>`<button class="ref" data-src="${src}.jpg" data-cap="${esc(cap)}"><img src="${src}.jpg" alt="${esc(cap)}"><span>${esc(cap)}</span></button>`).join('')}</div></div>`:''}</div>`).join('');
 const lb=document.getElementById('lb');
 document.getElementById('skillgrid').addEventListener('click',e=>{const nb=e.target.closest('.rhead button');if(nb){const r=nb.closest('.card').querySelector('.refs'),f=r.querySelector('.ref');r.scrollBy({left:+nb.dataset.d*((f?f.offsetWidth:260)+16),behavior:'smooth'});return}const b=e.target.closest('.ref');if(!b)return;lb.querySelector('img').src=b.dataset.src;lb.querySelector('img').alt=b.dataset.cap;lb.querySelector('p').textContent=b.dataset.cap;try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
 lb.querySelector('button').addEventListener('click',()=>lb.close());
@@ -378,7 +378,7 @@ document.getElementById('form').addEventListener('submit',e=>{e.preventDefault()
 const stage=document.getElementById('stage'),cb=document.getElementById('cvBack'),cf=document.getElementById('cvFront');
 const xb=cb.getContext('2d'),xf=cf.getContext('2d');
 const srcs=['nhs01','v1','mov2','nhs02','bmiv1','tns2','nhs06','v5','mov3','nhs04','tns1','v2','nhs07','mov5','nhs03','tns3'];
-const imgs=srcs.map(s=>{const im=new Image();im.src='img/'+s+'.jpg';return im});
+const imgs=srcs.map(s=>{const im=new Image();im.src=''+s+'.jpg';return im});
 const N=imgs.length,cards=[];
 for(let i=0;i<N;i++){const a=i/N*Math.PI*2,ring=i%2;cards.push({a,r:ring?1.0:0.78,y:(ring?-0.34:0.3)+Math.sin(i*1.7)*0.12,s:ring?1:0.85,rot:(Math.sin(i*2.3))*0.12,im:imgs[i]})}
 const stars=[];for(let i=0;i<70;i++){const u=Math.random()*2-1,t=Math.random()*Math.PI*2,R=0.6+Math.random()*0.9;stars.push({x:Math.sqrt(1-u*u)*Math.cos(t)*R,y:u*R*0.7,z:Math.sqrt(1-u*u)*Math.sin(t)*R,k:Math.random()<0.25?2:Math.random()<0.5?1:0,sz:2+Math.random()*4})}
