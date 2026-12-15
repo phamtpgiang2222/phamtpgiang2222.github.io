@@ -45,13 +45,17 @@ h3{font:800 22px/1.2 "Baloo 2",sans-serif;margin:0}
 .links a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
 .links a:hover{background:var(--paper)}
 .nav .btn{flex:none;min-height:42px;padding:0 18px}
+.langsw{flex:none;display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--paper)}.langsw a{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;font-weight:800;font-size:13.5px;letter-spacing:.04em;text-decoration:none;color:var(--ink)}.langsw a[aria-current]{background:var(--ink);color:var(--bg)}.langsw a:not([aria-current]):hover{background:color-mix(in srgb,var(--blue) 14%,transparent)}
+.langsw{align-items:center}.langsw svg{margin:0 2px 0 10px;flex:none}.langsw .short{display:none}@media(max-width:760px){.langsw .full{display:none}.langsw .short{display:inline}.langsw svg{display:none}}.langhint{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:8px 16px;border-radius:999px;border:2px dashed var(--blue);background:var(--paper);color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}.langhint:hover{background:var(--blue);color:#fff;border-style:solid}
+.lang{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;font-weight:800;font-size:14px;text-decoration:none}.lang:hover{background:var(--ink);color:var(--bg)}
 @media(max-width:760px){.nav .btn{display:none}.links{margin-left:0}}
 </style>
 <nav class="nav"><div class="wrap">
   <a class="logo" href="#top">Giang</a>
   <div class="links">
-    <a href="#about">Về mình</a><a href="#exp">Kinh nghiệm</a><a href="#work">Dự án</a><a href="#p3">Video viral</a><a href="#skills">Kỹ năng</a><a href="#contact">Liên hệ</a>
+    <a href="#about">Về mình</a><a href="#growth">Quy trình</a><a href="#exp">Kinh nghiệm</a><a href="#work">Case study</a><a href="#skills">Kỹ năng</a><a href="#contact">Liên hệ</a>
   </div>
+  <div class="langsw" role="group" aria-label="Ngôn ngữ / Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><a href="index.html" lang="vi" aria-current="true"><span class="full">Tiếng Việt</span><span class="short">VI</span></a><a href="en.html" lang="en" hreflang="en" data-sw><span class="full">English</span><span class="short">EN</span></a></div>
   <a class="btn pri" href="#contact">Làm việc cùng mình</a>
 </div></nav>
 
@@ -85,9 +89,10 @@ background:
   <div>
     <p class="hello script">Hello, I'm Giang!</p>
     <h1 class="name">Phạm Trần Phương Giang</h1>
-    <span class="role">Marketing Executive · Content & Social Media</span>
-    <p class="lead">Mình viết kịch bản video ngắn, xây kênh Facebook, TikTok từ con số 0, chạy quảng cáo và đọc số liệu để biết nội dung nào thật sự hiệu quả. Từ tiệm bánh mì ở Đà Nẵng đến hội chợ triển lãm ở Úc.</p>
-    <div class="cta"><a class="btn pri" href="#work">Xem dự án</a><a class="btn" href="#contact">Liên hệ</a></div>
+    <span class="role">Performance & Growth Marketing · Content-led</span>
+    <p class="lead">Mình làm creative quảng cáo, chạy Meta Ads và đo chi phí trên từng kết quả để biết nội dung nào thật sự mang về khách. Content là thế mạnh, còn số liệu quyết định thứ gì được nhân rộng.</p>
+    <div class="cta"><a class="btn pri" href="#work">Xem case study</a><a class="btn" href="#contact">Liên hệ</a></div>
+    <a class="langhint" href="en.html" lang="en" hreflang="en" data-sw><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>Read this portfolio in English →</a>
     <div class="meta">
       <div><b>2,5+ năm</b><span>kinh nghiệm marketing</span></div>
       <div><b>20+</b><span>dự án đã làm</span></div>
@@ -97,7 +102,7 @@ background:
   <div class="stage" id="stage" aria-label="Ảnh bài đăng và video của Giang bay quanh ảnh chân dung">
     <canvas id="cvBack"></canvas>
     <div class="stamp"><img src="me1.jpg" alt="Ảnh chân dung Phạm Trần Phương Giang"></div>
-    <div class="tag">Hướng viral · Đo bằng số liệu</div>
+    <div class="tag">Creative ra số · Tối ưu bằng dữ liệu</div>
     <canvas id="cvFront"></canvas>
   </div>
 </div></header>
@@ -114,12 +119,12 @@ background:
 @media(max-width:520px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-left:0;padding-left:0}}
 </style>
 <section class="stats" aria-label="Thành tích nổi bật"><div class="wrap sgrid">
-  <div class="stat"><b>2,8M</b><span>lượt xem video TikTok cao nhất</span></div>
-  <div class="stat"><b>10,3K</b><span>người theo dõi TikTok, xây từ con số 0</span></div>
-  <div class="stat"><b>12K</b><span>người theo dõi Facebook, cũng từ 0</span></div>
-  <div class="stat"><b>+23,8%</b><span>tin nhắn khách hàng, 1.033 lượt liên hệ</span></div>
-  <div class="stat"><b>716K+</b><span>lượt xem nội dung tiếng Anh tại Úc</span></div>
-  <div class="stat"><b>23%</b><span>tỷ lệ tương tác cao nhất, CTR tới 5,2%</span></div>
+  <div class="stat"><b>14M+ đ</b><span>ngân sách Meta Ads đã quản lý, 40 mẫu quảng cáo</span></div>
+  <div class="stat"><b>42.193đ</b><span>mỗi tin nhắn ở mẫu tốt nhất, rẻ hơn ~3 lần mẫu yếu nhất</span></div>
+  <div class="stat"><b>~500K</b><span>người tiếp cận từ 2 chiến dịch nhận diện</span></div>
+  <div class="stat"><b>5,2%</b><span>CTR cao nhất, tỷ lệ tương tác tới 23%</span></div>
+  <div class="stat"><b>+23,8%</b><span>tin nhắn khách hàng, 831 khách mới</span></div>
+  <div class="stat"><b>2,8M</b><span>lượt xem creative tốt nhất</span></div>
 </div></section>
 
 <style>
@@ -140,15 +145,34 @@ background:
 <section class="band about" id="about"><div class="wrap">
   <div class="photos">
     <div class="pol a"><span class="clip"></span><img src="me2.jpg" alt="Giang trong không gian làm việc"><span class="cap">work mode</span></div>
-    <div class="pol b"><img src="me3.jpg" alt="Ảnh selfie của Giang"><span class="cap">content mode</span></div>
+    <div class="pol b"><img src="me3.jpg" alt="Ảnh selfie của Giang"><span class="cap">data mode</span></div>
   </div>
   <div>
     <p class="script" style="font-size:28px;margin:0">Về mình</p>
-    <h2>Người làm content biết đọc số liệu</h2>
-    <p>Mình có hơn 2,5 năm làm marketing ở nhiều mô hình khác nhau: F&B, dịch vụ, bất động sản nhà ở thông minh và thị trường nước ngoài. Mình quản lý kênh social trên Facebook, TikTok, Instagram từ lên kế hoạch, sản xuất, đăng tải đến đo lường hiệu quả.</p>
-    <p>Thế mạnh của mình là viết kịch bản video ngắn hướng viral và content bắt trend, tự thiết kế hình ảnh và ứng dụng AI để rút ngắn thời gian sản xuất. Mình trực tiếp chạy quảng cáo, tự xây dashboard theo dõi hiệu suất và điều chỉnh kịp thời dựa trên số liệu. Ngoài ra mình có nền tảng viết bài chuẩn SEO và nghiên cứu từ khóa.</p>
+    <h2>Content là đầu vào, số liệu là thước đo</h2>
+    <p>Mình có hơn 2,5 năm làm marketing ở F&B, dịch vụ, nhà ở thông minh và thị trường nước ngoài. Từ quản lý kênh social, mình dần đi sâu vào phần mình thích nhất: chạy quảng cáo, đo chi phí trên từng kết quả và tìm ra creative nào thật sự kéo được khách.</p>
+    <p>Mình tự viết ad copy, lên campaign Meta Ads, dựng dashboard tự cập nhật và tối ưu theo CTR, chi phí mỗi tin nhắn, tỷ lệ tương tác. Nền tảng content giúp creative có hook mạnh, còn SEO và kinh nghiệm xây kênh từ con số 0 giúp mình hiểu tăng trưởng không chỉ đến từ quảng cáo.</p>
     <div class="edu"><span class="gpa">3.4<small>/ 4.0</small></span><div><b>Cử nhân Marketing</b><small>Đại học Tài chính – Marketing (UFM) · 2022 – 2026</small></div></div>
   </div>
+</div></section>
+
+<style>
+.growth{background:color-mix(in srgb,var(--blue) 7%,var(--bg));border-block:1px solid var(--line)}
+.loop{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;counter-reset:st}
+.loop li{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:18px 18px 16px;box-shadow:5px 5px 0 var(--sun);counter-increment:st}
+.loop li::before{content:counter(st,decimal-leading-zero);display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;font:800 18px "Baloo 2";margin-bottom:10px}
+.loop li:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:28px;font:800 22px "Baloo 2";color:var(--blue);z-index:1}
+.loop h3{margin:0 0 6px;font-size:18px}
+.loop p{margin:0 0 10px;font-size:15px;line-height:1.5}
+.loop .ex{display:block;font-size:13.5px;line-height:1.45;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--blue) 10%,transparent);border:1px dashed var(--blue)}
+.loop .ex b{color:var(--red)}
+@media(max-width:1100px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.loop li::after{display:none}}
+@media(max-width:600px){.loop{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band growth" id="growth"><div class="wrap">
+  <p class="script" style="font-size:28px;margin:0">Cách mình làm growth</p><h2>Một vòng lặp: thử, đo, nhân rộng</h2>
+  <p class="lead" style="max-width:60ch">Mình không chạy theo cảm tính. Mỗi chiến dịch đi qua 5 bước, và bước nào cũng có ví dụ thật từ các dự án bên dưới.</p>
+  <ol class="loop"><li><h3>Insight</h3><p>Đọc số liệu kênh và hiểu khách hàng đang muốn gì.</p><span class="ex"><b>Ví dụ:</b> dashboard cho thấy video đánh vào mong muốn lên top Google và tin nóng trong ngành vượt trội.</span></li><li><h3>Creative</h3><p>Viết hook, kịch bản và ad copy, thử nhiều hướng khác nhau.</p><span class="ex"><b>Ví dụ:</b> creative tốt nhất đạt 2,8 triệu lượt xem; 18/24 video vượt 100.000 lượt xem.</span></li><li><h3>Launch</h3><p>Lên campaign theo đúng mục tiêu: tin nhắn, nhận diện hay lượt xem.</p><span class="ex"><b>Ví dụ:</b> 40 mẫu quảng cáo Meta cho mục tiêu Tin nhắn và Nhận diện.</span></li><li><h3>Measure</h3><p>Đo chi phí trên từng kết quả thay vì chỉ nhìn lượt thích.</p><span class="ex"><b>Ví dụ:</b> mẫu tốt nhất 42.193đ/tin nhắn, rẻ hơn ~3 lần mẫu yếu nhất (126.795đ).</span></li><li><h3>Scale</h3><p>Giữ lại hướng thắng, bỏ hướng yếu, rồi nhân rộng.</p><span class="ex"><b>Ví dụ:</b> mẫu thắng nhận gần một nửa ngân sách (6,8/14,1 triệu); 2 hướng nội dung thắng được ưu tiên cho các video sau.</span></li></ol>
 </div></section>
 
 <style>
@@ -210,9 +234,18 @@ background:
 .pg:hover{background:var(--red)}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
 </style>
+<style>
+.adtbl{overflow-x:auto;margin-top:6px;border:2px solid var(--ink);border-radius:14px;background:var(--paper);box-shadow:4px 4px 0 var(--blue)}
+.adtbl table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:620px}
+.adtbl th,.adtbl td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.adtbl th{font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.adtbl td.n{text-align:right;font-variant-numeric:tabular-nums}.adtbl th.n{text-align:right}
+.adtbl tr.win td{background:color-mix(in srgb,var(--sun) 28%,transparent);font-weight:700}
+.adtbl tfoot td{font-weight:800;border-bottom:0}
+</style>
 <section class="band work" id="work"><div class="wrap">
-  <div class="head"><div><p class="script" style="font-size:28px;margin:0">Dự án tiêu biểu</p><h2>Mỗi dự án, một con số để chứng minh</h2></div>
-  <p class="lead" style="max-width:46ch">Mỗi dự án được trình bày theo cùng một thứ tự: mô tả công việc, sản phẩm đã làm, rồi đến thành quả.</p></div>
+  <div class="head"><div><p class="script" style="font-size:28px;margin:0">Case study</p><h2>Mỗi dự án, một kết quả đo được</h2></div>
+  <p class="lead" style="max-width:46ch">Mỗi case study đi theo cùng một thứ tự: bài toán và cách làm, sản phẩm đã làm, rồi đến kết quả.</p></div>
   <div id="projects"></div>
 </div></section>
 
@@ -243,8 +276,8 @@ background:
 </style>
 <section class="band" id="skills"><div class="wrap">
   <p class="script" style="font-size:28px;margin:0">Kỹ năng</p>
-  <h2>Làm được trọn một vòng marketing</h2>
-  <p class="lead">Từ ý tưởng, kịch bản, thiết kế, đăng tải, chạy quảng cáo đến báo cáo. Mỗi khâu đều có sản phẩm thật trong portfolio.</p>
+  <h2>Từ creative đến chuyển đổi</h2>
+  <p class="lead">Mình làm được cả phần creative lẫn phần chạy, đo và tối ưu. Mỗi kỹ năng đều có sản phẩm thật bên dưới.</p>
   <div class="sk" id="skillgrid"></div>
   <div class="tools" id="tools"><b style="margin-right:6px">Công cụ:</b></div>
 </div></section>
@@ -269,10 +302,10 @@ textarea{min-height:110px;resize:vertical}
 <section class="band contact" id="contact"><div class="wrap">
   <div>
     <p class="script">Let's work together!</p>
-    <h2>Cùng làm một chiến dịch thật đáng nhớ nhé?</h2>
-    <p style="max-width:48ch;opacity:.92">Mình nhận việc full-time, remote hoặc theo dự án cho content, social media, quảng cáo và SEO.</p>
-    <div class="line"><span class="k">Email</span><span>phamtpgiang2222@gmail.com</span><button class="copy" id="copyMail">Chép email</button></div>
-    <div class="line"><span class="k">Điện thoại</span><span>0 88888 4549</span></div>
+    <h2>Cùng làm một chiến dịch ra số nhé?</h2>
+    <p style="max-width:48ch;opacity:.92">Mình nhận việc full-time, remote hoặc theo dự án cho performance marketing, growth, quảng cáo và content.</p>
+    <div class="line"><span class="k">Email</span><a href="mailto:phamtpgiang2222@gmail.com" style="color:inherit">phamtpgiang2222@gmail.com</a><button class="copy" id="copyMail">Chép email</button></div>
+    <div class="line"><span class="k">Điện thoại</span><a href="tel:0888884549" style="color:inherit">0 88888 4549</a></div>
     <div class="line"><span class="k">Khu vực</span><span>TP. Hồ Chí Minh</span></div>
   </div>
   <form id="form">
@@ -294,50 +327,53 @@ textarea{min-height:110px;resize:vertical}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const jobs=[
- {when:'9/2026 – nay',title:'Marketing Executive',co:'Tài Nguyên SEO',mode:'Onsite',pts:[
-  'Viết kịch bản video TikTok (Hook, lời thoại, text overlay, cảnh quay) cho kênh về SEO & AI: <strong>27 video, gần 80.000 lượt xem</strong>.',
-  'Phân tích số liệu, tìm ra 2 hướng nội dung thắng và ưu tiên chúng cho các video sau.',
-  'Viết nội dung, set camp Facebook Ads: mẫu tốt nhất <strong>162 cuộc trò chuyện, 42.193đ/tin nhắn</strong>.',
-  'Viết content chuẩn SEO, nghiên cứu từ khóa; nhiều bài viết được đăng trên báo điện tử. Ứng dụng AI để research, viết kịch bản, tổng hợp báo cáo.']},
+ {when:'7/2026 – 11/2026',title:'Marketing Executive',co:'Tài Nguyên SEO',mode:'Onsite',pts:[
+  'Quản lý <strong>hơn 14 triệu đồng ngân sách Meta Ads</strong> trên 40 mẫu quảng cáo: tự viết ad copy, lên campaign và tối ưu theo chi phí mỗi kết quả.',
+  'Mẫu tốt nhất đạt <strong>162 cuộc trò chuyện, 42.193đ/tin nhắn</strong>, rẻ hơn ~3 lần mẫu yếu nhất; 2 chiến dịch nhận diện tiếp cận khoảng 500.000 người.',
+  'Dựng dashboard tự cập nhật hằng ngày, tìm ra 2 hướng nội dung thắng và ưu tiên chúng cho các video sau.',
+  'Viết kịch bản video TikTok cho kênh về SEO & AI: <strong>27 video, gần 80.000 lượt xem</strong>.',
+  'Viết content chuẩn SEO, lên kế hoạch guest post; nhiều bài viết được đăng trên báo điện tử.']},
  {when:'3/2026 – 6/2026',title:'Marketing Project Lead',co:'BMIV – Smart Modular Living',mode:'Hybrid',pts:[
-  'Triển khai và điều phối <strong>40+ chiến dịch</strong> trên Facebook, TikTok, Instagram: 45.000+ lượt hiển thị, 8.500+ lượt tương tác.',
-  'Theo dõi CTR, ER để tối ưu nội dung; phối hợp team thiết kế đảm bảo tiến độ và tính nhất quán.',
+  'Điều phối <strong>40+ chiến dịch</strong> trên Facebook, TikTok, Instagram: 45.000+ lượt hiển thị, 8.500+ lượt tương tác.',
+  'Theo dõi CTR, ER theo từng định dạng để dồn sức vào nội dung hiệu quả: <strong>CTR cao nhất 5,2%</strong>, ER cao nhất 23%.',
   'Nghiên cứu khách hàng, đối thủ, thị trường để đề xuất hướng triển khai.']},
  {when:'6/2025 – 12/2026',title:'Content Marketing',co:'Moviola.au',mode:'Remote',pts:[
-  'Triển khai nội dung tiếng Anh cho <strong>4 triển lãm tại Úc</strong>, mỗi triển lãm 2.000–4.000 người tham dự.',
+  'Làm nội dung tiếng Anh hướng tới bán vé cho <strong>4 triển lãm tại Úc</strong>, mỗi triển lãm 2.000–4.000 người tham dự.',
   'Góp phần xây cộng đồng <strong>15.000+ người theo dõi</strong>, phối hợp với đội ngũ làm việc từ xa.']},
  {when:'6/2024 – nay',title:'Content Marketing',co:'Tiệm Nhà Sữa',mode:'Hybrid',pts:[
-  'Viết kịch bản video ngắn theo trend: <strong>2 video TikTok viral 2,8 triệu và 1,4 triệu lượt xem</strong>.',
+  'Tin nhắn tăng <strong>23,8%</strong> với 1.033 khách liên hệ, trong đó <strong>831 khách mới</strong>. Theo dõi Facebook Ads và báo cáo qua Meta Business Suite.',
   'Xây TikTok từ 0 lên 10.300 người theo dõi, Facebook từ 0 lên 12.000; 2,7 triệu lượt xem Facebook trong 90 ngày.',
-  'Tin nhắn tăng 23,8% với 1.033 khách liên hệ, trong đó 831 khách mới. Theo dõi Facebook Ads và báo cáo qua Meta Business Suite.']},
+  'Viết kịch bản video ngắn theo trend: <strong>2 video TikTok viral 2,8 triệu và 1,4 triệu lượt xem</strong>.']},
  {when:'2024',title:'Digital Marketing Intern',co:'True Marketing',mode:'Hybrid',pts:[
-  'Hỗ trợ xây dựng SEO Content và tối ưu Google Shopping.',
-  'Nghiên cứu đối thủ, từ khóa và khách hàng mục tiêu để hỗ trợ kế hoạch marketing.']}
+  'Hỗ trợ chạy và báo cáo Facebook Ads (~10.000 lượt hiển thị), theo dõi số liệu qua Meta Business Suite và Google Analytics.',
+  'Hỗ trợ SEO content, tối ưu Google Shopping và nghiên cứu đối thủ, khách hàng mục tiêu.']}
 ];
 document.getElementById('timeline').innerHTML=jobs.map(j=>`<li><div class="when">${esc(j.when)}</div><div class="job"><h3>${esc(j.title)}</h3><span class="mode">${esc(j.mode)}</span><div class="co">${esc(j.co)}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div></li>`).join('');
 
 const ST='<svg aria-hidden="true"><use href="#st"/></svg>';
 const TT='https://www.tiktok.com/@tiemnhasua2311';
 const projects=[
- {id:'p1',n:'Project 01',t:'BMIV – Smart Modular Living',c:['Facebook','TikTok','Instagram','Dashboard'],
-  d:'Lên kế hoạch và triển khai chiến dịch đa nền tảng cho thương hiệu nhà ở thông minh, tập trung vào video ngắn và xây dựng thương hiệu. Phối hợp với team content và design, tự xây dashboard theo dõi lượt tiếp cận, tỷ lệ tương tác, CTR theo từng định dạng để tìm ra nhóm nội dung người xem phản hồi tốt.',
-  prods:[['bmiv3','Bài đăng: tiết kiệm thời gian, kiến trúc hiện đại'],['bmiv4','Bài đăng: kiến trúc hài hòa, lắp ráp linh hoạt'],['bmiv1','Bài đăng giới thiệu sản phẩm'],['bmiv2','Banner thương hiệu'],['bmivrep1','Báo cáo chiến dịch: lượt xem theo nền tảng, tương tác theo ngày'],['bmivrep2','Báo cáo reach từng bài, CTR Facebook, tỷ trọng định dạng'],['bmivdash','Dashboard theo dõi hiệu quả']],
-  k:[['45.000+','lượt hiển thị trong 6 tuần'],['8.500+','lượt tương tác'],['8–15%','tỷ lệ tương tác trung bình, cao nhất 23%'],['5,2%','CTR cao nhất']]},
- {id:'p2',n:'Project 02',t:'Moviola.au – Hội chợ triển lãm tại Úc',c:['Nội dung tiếng Anh','Sự kiện','Remote'],
-  d:'Lên ý tưởng và viết nội dung tiếng Anh trên Facebook, Instagram cho 4 sự kiện tại Úc: Melbourne Comic & Toy Fair, Artist Alley, Bendigo Pop Culture Expo và Cardfest. Nội dung gồm bán vé, đếm ngược, giới thiệu nhà triển lãm, thông báo ngày diễn ra, hoạt động nổi bật và chiến dịch theo mùa.',
-  links:[['Melbourne Comic & Toy Fair','https://www.facebook.com/profile.php?id=100091722893126'],['Artist Alley','https://www.facebook.com/profile.php?id=61576663539003'],['Bendigo Pop Culture Expo','https://www.facebook.com/bendigopopcultureexpo'],['Cardfest','https://www.facebook.com/profile.php?id=61583219685640']],
-  prods:[['mov6','Nhắc lịch "See you tomorrow" – Reservoir Market'],['mov7','Đếm ngược 5 ngày – Artist Alley'],['mov8','Giới thiệu nhà triển lãm – Reverie Publications'],['mov9','Thông báo mở cửa – Werribee Market'],['mov1','Bài đếm ngược'],['mov5','Bài đếm ngược'],['mov2','Bài đếm ngược sát ngày'],['mov3','Bài bán vé'],['mov4','Bài giới thiệu hoạt động'],['movstat','Số liệu trang']],
-  k:[['716.000+','lượt xem'],['255.000','người xem'],['8.400','lượt truy cập trang'],['1.400+','lượt tương tác']],note:'Mỗi hội chợ có 2.000–4.000 người tham dự.'},
- {id:'p3',n:'Project 03',t:'Tiệm Nhà Sữa – Bánh mì Sài Gòn ở Đà Nẵng',c:['F&B','TikTok viral','Thiết kế','Bao bì'],
-  d:'Phụ trách nội dung và thiết kế hình ảnh cho kênh Facebook, TikTok của tiệm: lên ý tưởng và viết kịch bản video ngắn theo trend (review món mới, hậu trường làm bánh, câu chuyện chủ tiệm, giá bình dân), thiết kế poster, menu và giấy gói bánh mì có QR dẫn về Grab, Shopee, Google Maps, Zalo, Facebook, TikTok.',
-  prods:[['poster1','Poster ưu đãi mua 1 tặng 1'],['menu-1','Menu bánh mì, xôi'],['menu-2','Menu đồ uống'],['tns1','Giấy gói bánh mì có QR 6 kênh'],['tns2','Poster món mới: xôi trộn'],['tns3','Menu món mới'],['tnsdash','Theo dõi số liệu kênh']],
+ {id:'p4',n:'Case 01',t:'Tài Nguyên SEO – Meta Ads & tăng trưởng kênh',c:['Meta Ads','Chi phí mỗi kết quả','Dashboard','SEO'],
+  d:'Quản lý hơn 14 triệu đồng ngân sách Meta Ads cho dịch vụ SEO & backlink, tự viết ad copy, lên campaign và tối ưu theo hai mục tiêu: tin nhắn tư vấn và nhận diện thương hiệu. Theo dõi chi phí mỗi tin nhắn và chi phí tiếp cận để giữ mẫu hiệu quả: mẫu tốt nhất rẻ hơn khoảng 3 lần mẫu yếu nhất và nhận gần một nửa ngân sách. Song song, viết kịch bản video cho kênh "Tiến Làm SEO AI" và dựng dashboard tự cập nhật hằng ngày, từ đó tìm ra 2 hướng nội dung thắng để nhân rộng.',
+  prods:[['pa_table','Quản lý 40 mẫu quảng cáo trên Meta Ads Manager'],['pa_best','Mẫu tốt nhất: 162 cuộc trò chuyện, 42.193đ mỗi tin nhắn'],['pa_reach','Quảng cáo nhận diện: 277.166 người, 6.447đ cho 1.000 người'],['adsdash','Báo cáo quảng cáo Meta'],['ai_auto','Dashboard tự cập nhật hằng ngày qua Supermetrics'],['seodash','Dashboard theo dõi video'],['v1','2.000 bài viết AI biến mất chỉ sau 3 tháng','47K'],['v5','Google ra luật mới: content AI bắt buộc fact-check','11K'],['v2','Dựng website bằng AI, 5 bước chuẩn SEO','9,8K'],['v6','6 bước lên top Google','7.497']],
+  tbl:{h:['Mẫu quảng cáo','Mục tiêu','Kết quả','Chi phí / kết quả','Đã chi'],r:[['ADS BACKLINK 18/07','Tin nhắn','162 tin nhắn','42.193đ','6.835.189đ',1],['REELS 22/07','Tin nhắn','39 tin nhắn','35.083đ','1.368.236đ'],['REELS 22/07 (mẫu 2)','Tin nhắn','14 tin nhắn','126.795đ','1.775.136đ'],['Quảng cáo lượt tương tác','Tương tác','7 tin nhắn','78.860đ','552.022đ'],['ADS REEL 1','Nhận diện','277.166 người','6.447đ / 1.000','1.786.999đ'],['ADS REELS 2','Nhận diện','221.391 người','8.063đ / 1.000','1.785.071đ']],f:['Tổng 6 mẫu chính','','222 tin nhắn · ~500K người','','14.102.653đ']},
+  k:[['14M+ đ','ngân sách đã quản lý trên 40 mẫu quảng cáo'],['42.193đ','mỗi tin nhắn ở mẫu tốt nhất, 162 tin nhắn'],['~3 lần','rẻ hơn mẫu yếu nhất (126.795đ/tin nhắn)'],['~500K','người tiếp cận từ 2 chiến dịch nhận diện'],['~80K','lượt xem từ 27 video TikTok']],note:'Kênh tăng trưởng tự nhiên song song: bài PR và bài SEO có backlink được đăng trên Báo Đà Nẵng, Báo Hà Tĩnh.'},
+ {id:'p3',n:'Case 02',t:'Tiệm Nhà Sữa – Từ lượt xem thành khách hàng',c:['F&B','Chuyển đổi','TikTok viral','QR đa kênh'],
+  d:'Xây kênh Facebook, TikTok cho tiệm bánh mì từ con số 0 và biến lượt xem thành khách: viết kịch bản video ngắn theo trend (review món mới, hậu trường làm bánh, câu chuyện chủ tiệm, giá bình dân), thiết kế poster, menu và giấy gói bánh mì có QR dẫn về Grab, Shopee, Google Maps, Zalo để khách đặt hàng ngay. Theo dõi tin nhắn, lượt liên hệ và khách mới qua Meta Business Suite để biết nội dung nào kéo được khách.',
+  prods:[['tnsdash','Theo dõi số liệu kênh'],['tns1','Giấy gói bánh mì có QR dẫn về 6 kênh đặt hàng và mạng xã hội'],['poster1','Poster ưu đãi mua 1 tặng 1'],['tns2','Poster món mới: xôi trộn'],['menu-1','Menu bánh mì, xôi'],['menu-2','Menu đồ uống'],['tns3','Menu món mới']],
   mq:[['nhs01','nhs02','nhg01','nhg09','nhs06','nhg17','nhs04','nhg10','nhg07','nhs03','nhg15','nhs07'],['nhs05','nhg14','nhg08','nhg12','nhg03','nhg13','nhg05','nhg02','nhg04','nhg11','nhg16','nhg06']],
-  k:[['0 → 10,3K','người theo dõi TikTok'],['0 → 12K','người theo dõi Facebook'],['2,8M','lượt xem video TikTok cao nhất'],['18/24','video trên đây vượt 100.000 lượt xem'],['2,7M','lượt xem Facebook trong 90 ngày'],['+23,8%','tin nhắn, 1.033 khách liên hệ, 831 khách mới']]},
- {id:'p4',n:'Project 04',t:'Tài Nguyên SEO – Dịch vụ SEO & backlink',c:['Meta Ads','SEO','PR báo chí','AI workflow'],
-  d:'Phụ trách nội dung và quảng cáo: chạy Meta Ads, viết bài SEO, bài PR, lên kế hoạch guest post trên báo điện tử và viết kịch bản video cho kênh "Tiến Làm SEO AI" trên Facebook, TikTok, YouTube. Tự làm dashboard theo dõi video, từ đó tìm ra 2 hướng nội dung thắng: đánh thẳng vào mong muốn lên top Google và tin nóng trong ngành.',
-  prods:[['v1','2.000 bài viết AI biến mất chỉ sau 3 tháng','47K'],['v5','Google ra luật mới: content AI bắt buộc fact-check','11K'],['v2','Dựng website bằng AI, 5 bước chuẩn SEO','9,8K'],['v6','6 bước lên top Google','7.497'],['v3','Leo top Google chỉ 60 giây','6,1K'],['v4','3 cách đưa AI vào công việc SEO','5,3K'],['seodash','Dashboard theo dõi video'],['adsdash','Báo cáo quảng cáo Meta']],
-  k:[['162','cuộc trò chuyện từ quảng cáo tốt nhất, 42.193đ mỗi tin nhắn'],['~500K','lượt tiếp cận từ 2 chiến dịch Reels'],['~48K','lượt xem video tốt nhất'],['~80K','lượt xem từ 27 video TikTok']],note:'Bài PR và bài SEO có backlink được đăng trên Báo Đà Nẵng, Báo Hà Tĩnh.'}
+  k:[['+23,8%','tin nhắn, 1.033 khách liên hệ'],['831','khách hàng mới'],['0 → 10,3K','người theo dõi TikTok'],['0 → 12K','người theo dõi Facebook'],['2,8M','lượt xem video TikTok cao nhất'],['2,7M','lượt xem Facebook trong 90 ngày']]},
+ {id:'p1',n:'Case 03',t:'BMIV – Tối ưu theo định dạng nội dung',c:['Đa nền tảng','CTR & ER','Dashboard','Nhà ở thông minh'],
+  d:'Điều phối 40+ chiến dịch đa nền tảng cho thương hiệu nhà ở thông minh. Tự xây dashboard theo dõi lượt tiếp cận, tỷ lệ tương tác và CTR theo từng định dạng, so sánh để tìm ra nhóm nội dung người xem phản hồi tốt và ưu tiên sản xuất. Phối hợp với team content và design để giữ tiến độ.',
+  prods:[['bmivrep2','Báo cáo reach từng bài, CTR Facebook, tỷ trọng định dạng'],['bmivrep1','Báo cáo chiến dịch: lượt xem theo nền tảng, tương tác theo ngày'],['bmivdash','Dashboard theo dõi hiệu quả'],['bmiv3','Bài đăng: tiết kiệm thời gian, kiến trúc hiện đại'],['bmiv4','Bài đăng: kiến trúc hài hòa, lắp ráp linh hoạt'],['bmiv1','Bài đăng giới thiệu sản phẩm'],['bmiv2','Banner thương hiệu']],
+  k:[['5,2%','CTR cao nhất'],['8–15%','tỷ lệ tương tác trung bình, cao nhất 23%'],['45.000+','lượt hiển thị trong 6 tuần'],['8.500+','lượt tương tác']]},
+ {id:'p2',n:'Case 04',t:'Moviola.au – Nội dung bán vé cho hội chợ tại Úc',c:['Thị trường quốc tế','Bán vé','Sự kiện','Remote'],
+  d:'Lên ý tưởng và viết nội dung tiếng Anh trên Facebook, Instagram cho 4 sự kiện tại Úc: Melbourne Comic & Toy Fair, Artist Alley, Bendigo Pop Culture Expo và Cardfest. Nội dung xoay quanh mục tiêu bán vé và kéo người tham dự: mở bán vé, đếm ngược, giới thiệu nhà triển lãm, thông báo ngày diễn ra và chiến dịch theo mùa.',
+  links:[['Melbourne Comic & Toy Fair','https://www.facebook.com/profile.php?id=100091722893126'],['Artist Alley','https://www.facebook.com/profile.php?id=61576663539003'],['Bendigo Pop Culture Expo','https://www.facebook.com/bendigopopcultureexpo'],['Cardfest','https://www.facebook.com/profile.php?id=61583219685640']],
+  prods:[['movstat','Số liệu trang'],['mov3','Bài bán vé'],['mov1','Bài đếm ngược'],['mov2','Bài đếm ngược sát ngày'],['mov6','Nhắc lịch "See you tomorrow" – Reservoir Market'],['mov7','Đếm ngược 5 ngày – Artist Alley'],['mov8','Giới thiệu nhà triển lãm – Reverie Publications'],['mov9','Thông báo mở cửa – Werribee Market'],['mov5','Bài đếm ngược'],['mov4','Bài giới thiệu hoạt động']],
+  k:[['716.000+','lượt xem'],['8.400','lượt truy cập trang'],['255.000','người xem'],['1.400+','lượt tương tác']],note:'Mỗi hội chợ có 2.000–4.000 người tham dự.'}
 ];
+const TBL_T='Số liệu từng mẫu quảng cáo';
 const lbl=(t,nav)=>`<div class="lbl"><h4>${ST}${esc(t)}</h4>${nav?'<div class="pn"><button data-d="-1" aria-label="Sản phẩm trước">‹</button><button data-d="1" aria-label="Sản phẩm sau">›</button></div>':''}</div>`;
 const prod=([src,cap,v])=>`<figure class="prod"><img src="${src}.jpg" alt="${esc(cap)}"><figcaption>${v?`<b>▶ ${esc(v)} lượt xem</b><br>`:''}${esc(cap)}</figcaption></figure>`;
 const clips=a=>a.map(n=>`<a class="tk" href="${TT}" tabindex="-1"><img src="${n}.jpg" alt="Video TikTok Tiệm Nhà Sữa"></a>`).join('');
@@ -345,6 +381,7 @@ document.getElementById('projects').innerHTML=projects.map(p=>`<article class="p
  <div class="ph"><div><span class="num">${esc(p.n)}</span><h3>${esc(p.t)}</h3></div><div class="chips">${p.c.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>
  <p class="desc">${esc(p.d)}</p>
  ${lbl('Sản phẩm đã làm',true)}<div class="prods" tabindex="0">${p.prods.map(prod).join('')}</div>
+ ${p.tbl?`${lbl(TBL_T)}<div class="adtbl" tabindex="0"><table><thead><tr>${p.tbl.h.map((h,i)=>`<th${i>1?' class="n"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${p.tbl.r.map(r=>`<tr${r[5]?' class="win"':''}>${r.slice(0,5).map((c,i)=>`<td${i>1?' class="n"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody><tfoot><tr>${p.tbl.f.map((c,i)=>`<td${i>1?' class="n"':''}>${esc(c)}</td>`).join('')}</tr></tfoot></table></div>`:''}
  ${p.links?`${lbl('Các trang mình góp phần làm nội dung')}<div class="pages">${p.links.map(([t,u])=>`<a class="pg" href="${u}">${esc(t)} ↗</a>`).join('')}</div>`:''}
  ${p.mq?`${lbl('Video TikTok đã làm cho tiệm')}<div class="mq"><div class="track">${clips(p.mq[0])+clips(p.mq[0])}</div></div><div class="mq rev" aria-hidden="true"><div class="track">${clips(p.mq[1])+clips(p.mq[1])}</div></div><p class="pnote">Rê chuột vào hàng video để dừng lại, bấm vào để mở <a href="${TT}">kênh TikTok của tiệm</a>. Số lượt xem lấy từ trang TikTok.</p>`:''}
  ${lbl('Thành quả')}<div class="kpis">${p.k.map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
@@ -355,12 +392,12 @@ document.querySelectorAll('.proj').forEach(pr=>{const r=pr.querySelector('.prods
  r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}})});
 
 const ico={social:'<path d="M4 6h16v10H9l-5 4z"/>',script:'<path d="M5 4h10l4 4v12H5z M14 4v5h5 M8 13h8 M8 17h5"/>',ads:'<path d="M4 18V9 M10 18V5 M16 18v-7 M22 18H2"/>',seo:'<circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>',web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/>',ai:'<path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/>',design:'<circle cx="12" cy="12" r="8"/><circle cx="9" cy="10" r="1.5"/><circle cx="14" cy="9" r="1.5"/><path d="M12 20c-2-3 2-4 4-3"/>'};
-const skills=[['social','Social Media Management','Lên kế hoạch nội dung theo tuần, tháng; đăng tải trên Facebook, TikTok, Instagram Reels, YouTube Shorts và theo dõi hiệu quả đến khâu báo cáo.',[['sk_plan','Social content plan Facebook + Instagram doanh nghiệp: 14 bài/tuần, chia pillar, format, trạng thái duyệt'],['sk_flow','Workflow sản xuất video TikTok: ý tưởng → kịch bản → quay → dựng, có bước duyệt ở từng khâu'],['sk_planner','Lên lịch đăng bài Facebook, Instagram trên Meta Business Suite cho hội chợ tại Úc'],['sk_fbinsight','Insights fanpage hội chợ Úc: 1.408.434 lượt xem bài đăng trong 30 ngày, tăng 447%'],['sk_ttinsight','TikTok Analytics kênh Tiến Làm SEO AI: 21,5K lượt xem video trong 28 ngày, tăng 1.711,8%']]],
-['script','Content & Scriptwriting','Viết kịch bản video ngắn có hook mạnh, giữ chân người xem; viết bài, caption; xây giọng nói thương hiệu (persona, tone, content pillar) cho kênh mới.',[['cs_script','Kịch bản video dạng bảng: cảnh, thời lượng, lời thoại, cảnh quay, text overlay, nhạc nền'],['cs_brief','Brief sản xuất video: tiêu đề, câu mở đầu 3 giây, ý chính, shot list cho buổi quay'],['cs_brand','Tài liệu định vị và định hướng kênh TikTok mới: nguyên tắc, quy trình 15 bước, pillar, tone & mood'],['cs_ads1','Content quảng cáo dịch vụ guest post báo tỉnh – Tài Nguyên SEO'],['cs_ads2','Content quảng cáo dịch vụ text link trang chủ & chuyên mục – Tài Nguyên SEO'],['cs_en1','Content tiếng Anh giới thiệu nhà triển lãm Lots of Pops – Melbourne Comic & Toy Fair'],['cs_en2','Content tiếng Anh công bố lịch sự kiện 2027 – Melbourne Comic & Toy Fair']]],
-['ads','Paid Ads & Analytics','Chạy và theo dõi quảng cáo social; xây dashboard đo reach, ER, CTR, CPM để tìm insight và đề xuất điều chỉnh kịp thời.',[['pa_table','Quản lý 40 mẫu quảng cáo trên Meta Ads Manager, mục tiêu Tin nhắn và Nhận diện'],['pa_best','Phân tích mẫu quảng cáo tốt nhất: 162 cuộc trò chuyện, 42.193đ mỗi tin nhắn'],['pa_reach','Quảng cáo nhận diện: 277.166 người tiếp cận, 6.447đ cho 1.000 người'],['bmivrep1','Dashboard tự xây: lượt xem theo nền tảng, tương tác theo ngày – BMIV'],['bmivrep2','Dashboard tự xây: reach từng bài, CTR Facebook, tỷ trọng định dạng – BMIV'],['pa_fb60','Insights Facebook 60 ngày: 81.601 lượt xem, tăng 906,6%']]],
-['seo','SEO Content','Nghiên cứu từ khóa, viết bài chuẩn SEO; lên outline và viết guest post với anchor tự nhiên, meta title tối ưu và nguồn dữ liệu uy tín.',[['seo_kw','Nghiên cứu từ khóa theo câu hỏi, giới từ, so sánh: chủ đề "lắp wifi" với 136 từ khóa'],['seo_outline','Outline bài guest post: tiêu đề, dàn ý, vị trí đặt anchor, bài mẫu và nguồn số liệu uy tín'],['seo_plan','Kế hoạch guest post: URL đích, anchor text, chủ đề và yêu cầu nội dung từng bài'],['seo_dn','Bài PR thương hiệu đăng trên Báo Đà Nẵng'],['seo_ht','Bài SEO "SEO là gì?" có backlink, đăng trên Báo Hà Tĩnh']]],
-['web','Website','Thiết kế và chỉnh sửa landing page, blog cơ bản; tối ưu bố cục và trải nghiệm người dùng theo mục tiêu marketing.',[['web_wp','Quản trị website WordPress Tài Nguyên SEO: 200 bài viết, bản nháp bài SEO, theo dõi lỗi 404 với Rank Math'],['web_bmiv','Trang "Về chúng tôi" trên website BMIV – Modular Home'],['web_mctf','Trang bán vé sự kiện Melbourne Comic & Toy Fair trên Eventbrite']]],
-['ai','AI Workflow','Dùng AI để nghiên cứu trend, phát triển ý tưởng, viết nháp kịch bản; thiết lập dashboard số liệu tự cập nhật hằng ngày để theo dõi hiệu quả kênh.',[['ai_auto','Dashboard tự cập nhật số liệu hằng ngày cho kênh Tiến Làm SEO AI, lấy dữ liệu qua Supermetrics'],['ai_skills','Cài và dùng bộ skill SEO trên Claude cho từng đầu việc'],['ai_dash','Dashboard kênh TikTok Tiến Làm SEO AI dựng cùng AI: lượt xem, follower, video đăng'],['ai_script','Viết kịch bản video cùng AI kèm phác thảo storyboard, có chỉnh sửa lại']]],
+const skills=[['ads','Performance Ads & Analytics','Quản lý hơn 14 triệu đồng ngân sách Meta Ads; lên campaign, viết ad copy và tối ưu theo mục tiêu tin nhắn, nhận diện; đọc CTR, chi phí tiếp cận, chi phí mỗi kết quả để giữ lại mẫu hiệu quả.',[['pa_table','Quản lý 40 mẫu quảng cáo trên Meta Ads Manager, mục tiêu Tin nhắn và Nhận diện'],['pa_best','Phân tích mẫu quảng cáo tốt nhất: 162 cuộc trò chuyện, 42.193đ mỗi tin nhắn'],['pa_reach','Quảng cáo nhận diện: 277.166 người tiếp cận, 6.447đ cho 1.000 người'],['bmivrep1','Dashboard tự xây: lượt xem theo nền tảng, tương tác theo ngày – BMIV'],['bmivrep2','Dashboard tự xây: reach từng bài, CTR Facebook, tỷ trọng định dạng – BMIV'],['pa_fb60','Insights Facebook 60 ngày: 81.601 lượt xem, tăng 906,6%']]],
+['ai','Data & Automation','Dựng dashboard tự cập nhật hằng ngày bằng AI và Supermetrics để theo dõi hiệu quả kênh; dùng AI để nghiên cứu trend và rút ngắn thời gian sản xuất.',[['ai_auto','Dashboard tự cập nhật số liệu hằng ngày cho kênh Tiến Làm SEO AI, lấy dữ liệu qua Supermetrics'],['ai_dash','Dashboard kênh TikTok Tiến Làm SEO AI dựng cùng AI: lượt xem, follower, video đăng'],['ai_skills','Cài và dùng bộ skill SEO trên Claude cho từng đầu việc'],['ai_script','Viết kịch bản video cùng AI kèm phác thảo storyboard, có chỉnh sửa lại']]],
+['script','Performance Creative & Copywriting','Viết hook, kịch bản video ngắn và ad copy để giữ chân người xem và kéo ra hành động; xây giọng nói thương hiệu cho kênh mới.',[['cs_ads1','Ad copy dịch vụ guest post báo tỉnh – Tài Nguyên SEO'],['cs_ads2','Ad copy dịch vụ text link trang chủ & chuyên mục – Tài Nguyên SEO'],['cs_script','Kịch bản video dạng bảng: cảnh, thời lượng, lời thoại, cảnh quay, text overlay, nhạc nền'],['cs_brief','Brief sản xuất video: tiêu đề, câu mở đầu 3 giây, ý chính, shot list cho buổi quay'],['cs_brand','Tài liệu định vị và định hướng kênh TikTok mới: nguyên tắc, quy trình 15 bước, pillar, tone & mood'],['cs_en1','Content tiếng Anh giới thiệu nhà triển lãm Lots of Pops – Melbourne Comic & Toy Fair'],['cs_en2','Content tiếng Anh công bố lịch sự kiện 2027 – Melbourne Comic & Toy Fair']]],
+['seo','SEO & Organic Growth','Nghiên cứu từ khóa, viết bài chuẩn SEO; lên outline và viết guest post với anchor tự nhiên, meta title tối ưu và nguồn dữ liệu uy tín.',[['seo_kw','Nghiên cứu từ khóa theo câu hỏi, giới từ, so sánh: chủ đề "lắp wifi" với 136 từ khóa'],['seo_outline','Outline bài guest post: tiêu đề, dàn ý, vị trí đặt anchor, bài mẫu và nguồn số liệu uy tín'],['seo_plan','Kế hoạch guest post: URL đích, anchor text, chủ đề và yêu cầu nội dung từng bài'],['seo_dn','Bài PR thương hiệu đăng trên Báo Đà Nẵng'],['seo_ht','Bài SEO "SEO là gì?" có backlink, đăng trên Báo Hà Tĩnh']]],
+['social','Social Media Management','Lên kế hoạch nội dung theo tuần, tháng; đăng tải trên Facebook, TikTok, Instagram Reels, YouTube Shorts và theo dõi hiệu quả đến khâu báo cáo.',[['sk_plan','Social content plan Facebook + Instagram doanh nghiệp: 14 bài/tuần, chia pillar, format, trạng thái duyệt'],['sk_flow','Workflow sản xuất video TikTok: ý tưởng → kịch bản → quay → dựng, có bước duyệt ở từng khâu'],['sk_planner','Lên lịch đăng bài Facebook, Instagram trên Meta Business Suite cho hội chợ tại Úc'],['sk_fbinsight','Insights fanpage hội chợ Úc: 1.408.434 lượt xem bài đăng trong 30 ngày, tăng 447%'],['sk_ttinsight','TikTok Analytics kênh Tiến Làm SEO AI: 21,5K lượt xem video trong 28 ngày, tăng 1.711,8%']]],
+['web','Website & Landing Page','Thiết kế và chỉnh sửa landing page, blog cơ bản; tối ưu bố cục và trải nghiệm người dùng theo mục tiêu chuyển đổi.',[['web_wp','Quản trị website WordPress Tài Nguyên SEO: 200 bài viết, bản nháp bài SEO, theo dõi lỗi 404 với Rank Math'],['web_bmiv','Trang "Về chúng tôi" trên website BMIV – Modular Home'],['web_mctf','Trang bán vé sự kiện Melbourne Comic & Toy Fair trên Eventbrite']]],
 ['design','Design & Media','Thiết kế ấn phẩm social, infographic, banner, brochure; chỉnh sửa ảnh, video; lên concept hình ảnh và tham gia quay chụp.',[['ds_bro1','Brochure webinar AI Marketing Hack (mặt trong)'],['ds_bro2','Brochure webinar AI Marketing Hack (mặt ngoài)'],['poster1','Poster ưu đãi mua 1 tặng 1 – Tiệm Nhà Sữa'],['ds_2weeks','Poster đếm ngược 2 tuần – Melbourne Comic & Toy Fair'],['tns2','Poster món mới xôi trộn – Tiệm Nhà Sữa'],['tns1','Giấy gói bánh mì có QR 6 kênh'],['menu-1','Menu bánh mì, xôi – Tiệm Nhà Sữa'],['bmiv2','Banner thương hiệu BMIV'],['ds_vid1','Video ngắn Tiệm Nhà Sữa: 1,4 triệu lượt xem'],['ds_vid2','Video kênh Tiến Làm SEO AI: 47K lượt xem'],['ds_event1','Điều phối workshop trải nghiệm cho sinh viên'],['ds_event2','Chuẩn bị không gian và dụng cụ cho workshop']]]];
 document.getElementById('skillgrid').innerHTML=skills.map(([i,t,d,r])=>`<div class="card${r?' wide':''}"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p>${r?`<div class="rhead pn"><button data-d="-1" aria-label="Ảnh trước">‹</button><button data-d="1" aria-label="Ảnh sau">›</button></div><div class="rframe"><div class="refs" tabindex="0">${r.map(([src,cap])=>`<button class="ref" data-src="${src}.jpg" data-cap="${esc(cap)}"><img src="${src}.jpg" alt="${esc(cap)}"><span>${esc(cap)}</span></button>`).join('')}</div></div>`:''}</div>`).join('');
 const lb=document.getElementById('lb');
@@ -368,11 +405,31 @@ document.getElementById('skillgrid').addEventListener('click',e=>{const nb=e.tar
 lb.querySelector('button').addEventListener('click',()=>lb.close());
 document.querySelectorAll('.refs').forEach(r=>r.addEventListener('keydown',e=>{const f=r.querySelector('.ref'),w=(f?f.offsetWidth:260)+16;if(e.key==='ArrowRight'){e.preventDefault();r.scrollBy({left:w,behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:-w,behavior:'smooth'})}}));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
-document.getElementById('tools').insertAdjacentHTML('beforeend',['Meta Business Suite','Facebook Ads Manager','Google Analytics 4','TikTok Analytics','Google Sheets, Excel','Canva','CapCut','Looker Studio','Power BI','Google Workspace','Claude, ChatGPT'].map(t=>`<span class="t">${esc(t)}</span>`).join(''));
+document.getElementById('tools').insertAdjacentHTML('beforeend',['Meta Ads Manager','Meta Business Suite','Google Analytics 4','Looker Studio','Supermetrics','TikTok Analytics','Google Sheets, Excel','Power BI','Claude, ChatGPT','Canva','CapCut','WordPress'].map(t=>`<span class="t">${esc(t)}</span>`).join(''));
+
+/* Chuyển ngôn ngữ nhưng giữ nguyên phần đang xem */
+document.querySelectorAll('a[data-sw]').forEach(a=>a.addEventListener('click',e=>{
+ e.preventDefault();let id='';
+ document.querySelectorAll('header[id],section[id],article[id]').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.35)id=el.id});
+ try{localStorage.setItem('lang',a.lang)}catch(_){}
+ location.href=a.getAttribute('href')+(id&&id!=='top'?'#'+id:'');
+}));
 
 const btn=document.getElementById('copyMail');
 btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('phamtpgiang2222@gmail.com');btn.textContent='Đã chép ✓'}catch(e){btn.textContent='Chép thủ công giúp mình nhé'}setTimeout(()=>btn.textContent='Chép email',2200)});
-document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='Đây là bản xem trước giao diện, lời nhắn chưa được gửi đi. Bạn liên hệ qua email hoặc điện thoại bên cạnh nhé!'});
+/* Form liên hệ: dán Access Key của Web3Forms vào WEB3FORMS_KEY để nhận lời nhắn qua email. Để trống thì nút Gửi sẽ mở ứng dụng email. */
+const WEB3FORMS_KEY='';
+const MAIL='phamtpgiang2222@gmail.com';
+document.getElementById('form').addEventListener('submit',async e=>{e.preventDefault();
+ const f=e.target,out=document.getElementById('sent'),btn=f.querySelector('button[type=submit]');
+ const n=f.fn.value.trim(),em=f.fe.value.trim(),m=f.fm.value.trim();
+ const mailto=()=>{location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Liên hệ từ portfolio – '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+' – '+em);out.textContent='Đang mở ứng dụng email của bạn. Nếu không thấy, vui lòng gửi về '+MAIL+' nhé!'};
+ if(!WEB3FORMS_KEY){mailto();return}
+ btn.disabled=true;out.textContent='Đang gửi…';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'Lời nhắn mới từ portfolio – '+n,from_name:'Portfolio Phương Giang',name:n,email:em,replyto:em,message:m})});
+  const j=await r.json();if(j.success){out.textContent='Cảm ơn bạn! Lời nhắn đã được gửi, mình sẽ phản hồi sớm nhất.';f.reset()}else throw 0}
+ catch(_){out.textContent='Chưa gửi được, bạn thử lại hoặc email trực tiếp về '+MAIL+' nhé.'}
+ btn.disabled=false});
 
 /* ===== Vũ trụ nội dung 3D ===== */
 const stage=document.getElementById('stage'),cb=document.getElementById('cvBack'),cf=document.getElementById('cvFront');
